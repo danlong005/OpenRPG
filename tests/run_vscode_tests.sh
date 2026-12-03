@@ -87,6 +87,35 @@ grep -q '// my notes' "$L" && grep -q '"--verbose"' "$L" && ! grep -q '/somewher
     grep -q '"program": ".*PGMA' "$L" && jsonc_ok "$L"
 check "user edits kept; only the program path changes" $? "$L"
 
+# 4a. "cppvsdbg", which rpgc used to write on Windows, cannot read the DWARF
+#     debug information the program has: it becomes "lldb" (CodeLLDB), and
+#     the rest of the configuration stays as it was.
+cat > "$L" <<'JSON'
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "cppvsdbg",
+            "request": "launch",
+            "name": "Debug PGMA",
+            "program": "/somewhere/old/PGMA",
+            "args": ["--verbose"],
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
+JSON
+compile PGMA
+grep -q '"type": "lldb"' "$L" && ! grep -q cppvsdbg "$L" && grep -q '"--verbose"' "$L" &&
+    ! grep -q '/somewhere/old' "$L" && jsonc_ok "$L"
+check "an old cppvsdbg configuration becomes lldb" $? "$L"
+
+# 4b. Any other debugger type is the user's choice, and kept.
+sed -i.bak 's/"type": "lldb"/"type": "cppdbg"/' "$L" && rm -f "$L.bak"
+compile PGMA
+grep -q '"type": "cppdbg"' "$L" && jsonc_ok "$L"
+check "a debugger type the user chose is kept" $? "$L"
+
 # 5. An existing settings.json with comments and other settings.
 cat > "$S" <<'JSON'
 {

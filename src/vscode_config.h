@@ -20,10 +20,13 @@ std::string jsonEscape(const std::string& s);
 
 // Makes launch.json at `path` hold a configuration named `name` for
 // `program`. One the user already has keeps everything they put in it; only
-// its "program" is brought up to date. Otherwise a new configuration of
-// type `type` is appended to "configurations", next to any others.
+// its "program" is brought up to date -- and its "type", when that is
+// `staleType`, one an earlier rpgc wrote that cannot debug the program.
+// Otherwise a new configuration of type `type` is appended to
+// "configurations", next to any others.
 VscodeEdit upsertLaunchConfig(const std::string& path, const std::string& name,
-                              const std::string& type, const std::string& program);
+                              const std::string& type, const std::string& program,
+                              const std::string& staleType = "");
 
 // Makes settings.json at `path` have `key` (a boolean setting): added as
 // `value` when missing. A value the user set is theirs, and kept.

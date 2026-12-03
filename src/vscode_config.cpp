@@ -1,4 +1,5 @@
 #include "vscode_config.h"
+#include <algorithm>
 
 #include <cstdio>
 #include <fstream>
@@ -177,7 +178,8 @@ std::string configText(const std::string& name, const std::string& type, const s
 } // namespace
 
 VscodeEdit upsertLaunchConfig(const std::string& path, const std::string& name,
-                              const std::string& type, const std::string& program) {
+                              const std::string& type, const std::string& program,
+                              const std::string& staleType) {
     std::string text;
     bool exists = false;
     readFile(path, text, exists);
@@ -203,14 +205,35 @@ VscodeEdit upsertLaunchConfig(const std::string& path, const std::string& name,
             if (n && n->kind == '"' && n->str == name) { mine = &e; break; }
         }
         if (mine) {
-            // The user's configuration: only where the program is changes.
+            // The user's configuration: only where the program is changes,
+            // and a debugger type rpgc itself got wrong.
             const Node* prog = mine->get("program");
+            const Node* typ = mine->get("type");
             std::string lit = "\"" + jsonEscape(program) + "\"";
-            if (prog && prog->kind == '"' && prog->str == program) return VscodeEdit::Unchanged;
-            if (prog)
-                updated = text.substr(0, prog->begin) + lit + text.substr(prog->end);
-            else
-                updated = withFirstMember(text, *mine, "        \"program\": " + lit);
+            bool progOk = prog && prog->kind == '"' && prog->str == program;
+            bool typeStale = !staleType.empty() && typ && typ->kind == '"' && typ->str == staleType;
+            if (progOk && !typeStale) return VscodeEdit::Unchanged;
+            updated = text;
+            // Back to front, so the earlier offsets still hold.
+            std::vector<std::pair<const Node*, std::string>> edits;
+            if (prog && !progOk) edits.emplace_back(prog, lit);
+            if (typeStale) edits.emplace_back(typ, "\"" + jsonEscape(type) + "\"");
+            std::sort(edits.begin(), edits.end(),
+                      [](const auto& a, const auto& b) { return a.first->begin > b.first->begin; });
+            for (auto& [n, repl] : edits)
+                updated = updated.substr(0, n->begin) + repl + updated.substr(n->end);
+            if (!prog) {
+                Node again;
+                Reader(updated).document(again);
+                const Node* cfgs = again.get("configurations");
+                for (auto& e : cfgs->elems) {
+                    const Node* n = e.kind == '{' ? e.get("name") : nullptr;
+                    if (n && n->kind == '"' && n->str == name) {
+                        updated = withFirstMember(updated, e, "        \"program\": " + lit);
+                        break;
+                    }
+                }
+            }
         } else if (configs->elems.empty()) {
             // "[]", or "[" and "]" with only blanks (or a comment) between.
             std::string inner = text.substr(configs->begin + 1, configs->end - configs->begin - 2);

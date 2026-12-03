@@ -871,20 +871,19 @@ int main(int argc, char* argv[]) {
             rpgc_mkdir(".vscode");
         }
 
-        // Choose debugger type based on platform
-#if defined(_WIN32)
-        std::string dbg_type = "cppvsdbg";
-        std::string dbg_ext_name = "C/C++ (ms-vscode.cpptools)";
-#else
+        // CodeLLDB on every platform. The compilers rpgc drives write DWARF
+        // debug information, Windows' bundled llvm-mingw clang included;
+        // Windows used to get "cppvsdbg", the Visual Studio debugger, which
+        // reads only PDB, so it could not map the program to its .rpgle.
+        // A configuration an earlier rpgc wrote with it is corrected.
         std::string dbg_type = "lldb";
         std::string dbg_ext_name = "CodeLLDB (vadimcn.vscode-lldb)";
-#endif
 
         // launch.json: this program's configuration is added, or brought up
         // to date, next to any others -- it used to replace the whole file,
         // so only the last program compiled could be debugged.
         std::string cfgName = "Debug " + base;
-        switch (rpgc::upsertLaunchConfig(".vscode/launch.json", cfgName, dbg_type, abs_exe)) {
+        switch (rpgc::upsertLaunchConfig(".vscode/launch.json", cfgName, dbg_type, abs_exe, "cppvsdbg")) {
             case rpgc::VscodeEdit::Created:
             case rpgc::VscodeEdit::Updated:
                 std::cerr << "Debug configuration \"" << cfgName << "\" written to .vscode/launch.json\n";

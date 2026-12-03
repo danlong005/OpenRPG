@@ -356,12 +356,7 @@ clang++ -std=c++17 -I/usr/local/share/rpgc/runtime \
 
 `rpgc -g` compiles with full debug symbols and generates `.vscode/launch.json` for the **CodeLLDB** extension. The debugger maps execution back to your original `.rpgle` source.
 
-**One-time setup** — install the VS Code extension for your platform:
-
-| Platform | Extension |
-|----------|-----------|
-| macOS / Linux | [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb) (`vadimcn.vscode-lldb`) |
-| Windows | [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) (`ms-vscode.cpptools`) |
+**One-time setup** — install [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb) (`vadimcn.vscode-lldb`), on macOS, Linux and Windows alike. (Earlier versions of rpgc set Windows up for Microsoft's C/C++ debugger, which cannot read the debug information rpgc's compilers write; a configuration they made is switched to CodeLLDB the next time you compile.)
 
 **Per-program:**
 ```bash
@@ -369,6 +364,13 @@ rpgc -g program.rpgle -o program
 ```
 
 Then open the folder in VS Code, set breakpoints in your `.rpgle` file, and press **F5**.
+
+**Variables** go by their RPG names in lowercase: `amt`, `cust`, `rec`, in the Variables view, in watch expressions and in the debug console. The mainline's fields are listed as locals while the mainline or one of its subroutines runs, and a procedure shows its parameters and locals. Two names stand for indicators: `inlr` is `*INLR`, and `in[50]` is `*IN50`. A few things still show their generated C++ form:
+
+- A data structure's subfields are uppercase: `rec.QTY`.
+- A procedure's locals and parameters are listed twice, once uppercase and once lowercase. Both are the same variable.
+- A packed or zoned subfield that has never been set holds blanks, as on IBM i, and shows as `NaN`.
+- A name the generated code already uses for something else gets no lowercase form. Use the uppercase name instead.
 
 What `-g` writes in the current folder's `.vscode`:
 

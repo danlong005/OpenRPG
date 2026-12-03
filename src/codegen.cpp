@@ -41,6 +41,7 @@ std::string CodeGen::generate(Program& program) {
         if (at != std::string::npos)
             code.insert(at + inc.size(), "#include \"rpg_regex_runtime.h\"\n");
     }
+    if (debug_mode_) code = resolveDebugAliases(code);
     return code;
 }
 
@@ -153,6 +154,141 @@ std::string CodeGen::resolveLineMarkers(const std::string& code, const std::stri
         put(text);
     }
     if (!code.empty() && code.back() != '\n' && !out.empty()) out.pop_back();
+    return out;
+}
+
+static const char* const kAliasMarker = "//@RPGC_ALIAS ";
+
+void CodeGen::emitDebugAlias(const std::string& alias, const std::string& target) {
+    if (!debug_mode_) return;
+    if (at_file_scope_) global_aliases_.emplace_back(alias, target);
+    emitIndent();
+    out_ << kAliasMarker << alias << " " << target << "\n";
+}
+
+void CodeGen::emitDebugAlias(const std::string& name) {
+    std::string lower = name;
+    for (auto& c : lower) c = (char)std::tolower((unsigned char)c);
+    if (lower != name) emitDebugAlias(lower, name);
+}
+
+void CodeGen::emitGlobalDebugAliases() {
+    if (!debug_mode_) return;
+    bool saved = at_file_scope_;
+    at_file_scope_ = false;
+    for (const auto& [alias, target] : global_aliases_) emitDebugAlias(alias, target);
+    at_file_scope_ = saved;
+}
+
+// Names an alias must not take although the generated code does not spell
+// them: C++'s keywords, and lowercase object-like macros from the headers a
+// program includes (errno is one in every C library; near, far, small and
+// interface come with <windows.h>).
+static const std::set<std::string>& reservedAliasNames() {
+    static const std::set<std::string> names = {
+        "alignas", "alignof", "and", "and_eq", "asm", "auto", "bitand", "bitor", "bool",
+        "break", "case", "catch", "char", "char16_t", "char32_t", "char8_t", "class",
+        "compl", "concept", "const", "const_cast", "consteval", "constexpr", "constinit",
+        "continue", "co_await", "co_return", "co_yield", "decltype", "default", "delete",
+        "do", "double", "dynamic_cast", "else", "enum", "explicit", "export", "extern",
+        "false", "float", "for", "friend", "goto", "if", "inline", "int", "long", "mutable",
+        "namespace", "new", "noexcept", "not", "not_eq", "nullptr", "operator", "or",
+        "or_eq", "private", "protected", "public", "register", "reinterpret_cast",
+        "requires", "return", "short", "signed", "sizeof", "static", "static_assert",
+        "static_cast", "struct", "switch", "template", "this", "thread_local", "throw",
+        "true", "try", "typedef", "typeid", "typename", "union", "unsigned", "using",
+        "virtual", "void", "volatile", "wchar_t", "while", "xor", "xor_eq",
+        "main", "errno", "stdin", "stdout", "stderr", "assert", "offsetof", "environ",
+        "near", "far", "pascal", "cdecl", "interface", "small", "hyper", "unix", "linux",
+    };
+    return names;
+}
+
+static bool isIdentStart(char c) { return std::isalpha((unsigned char)c) || c == '_'; }
+static bool isIdentChar(char c)  { return std::isalnum((unsigned char)c) || c == '_'; }
+
+static bool isCppIdentifier(const std::string& s) {
+    if (s.empty() || !isIdentStart(s[0])) return false;
+    for (char c : s) if (!isIdentChar(c)) return false;
+    return true;
+}
+
+std::string CodeGen::resolveDebugAliases(const std::string& code) {
+    const std::string marker = kAliasMarker;
+    // Every identifier the generated code spells, outside comments and
+    // literals (and the markers): an alias by any of these names could
+    // shadow it, or be shadowed.
+    std::set<std::string> used;
+    for (size_t i = 0; i < code.size();) {
+        char c = code[i];
+        if (c == '/' && i + 1 < code.size() && code[i + 1] == '/') {
+            i = code.find('\n', i); if (i == std::string::npos) break;
+        } else if (c == '/' && i + 1 < code.size() && code[i + 1] == '*') {
+            i = code.find("*/", i + 2); if (i == std::string::npos) break; i += 2;
+        } else if (c == '"' || c == '\'') {
+            for (i++; i < code.size() && code[i] != c; i++)
+                if (code[i] == '\\') i++;
+            i++;
+        } else if (isIdentStart(c)) {
+            size_t j = i;
+            while (j < code.size() && isIdentChar(code[j])) j++;
+            used.insert(code.substr(i, j - i));
+            i = j;
+        } else if (std::isdigit((unsigned char)c)) {
+            while (i < code.size() && (isIdentChar(code[i]) || code[i] == '.')) i++;
+        } else {
+            i++;
+        }
+    }
+    // An alias belongs to the line before it -- a declaration, a function's
+    // opening -- and must not take the next RPG line's number: a breakpoint
+    // on that line would stop on the alias, before the variable it names
+    // is set up (in a subroutine), or while the globals are constructed.
+    // So under an RPG #line, it repeats the previous line's number, and the
+    // numbering resumes after it. Under the compiler's own markers
+    // (resolveLineMarkers, which runs later) it needs nothing.
+    std::string out;
+    out.reserve(code.size());
+    bool rpgMapped = false;    // the last #line named an RPG line
+    long rpgNext = 0;          // the number the next line has under it
+    std::string rpgFile;       // that #line's file operand, as written
+    size_t pos = 0;
+    while (pos < code.size()) {
+        size_t nl = code.find('\n', pos);
+        size_t end = nl == std::string::npos ? code.size() : nl;
+        std::string line = code.substr(pos, end - pos);
+        pos = nl == std::string::npos ? code.size() : nl + 1;
+        size_t at = line.find(marker);
+        if (at == std::string::npos || line.find_first_not_of(' ') != at) {
+            if (line.rfind("#line ", 0) == 0) {
+                size_t numEnd = line.find(' ', 6);
+                std::string num = line.substr(6, numEnd == std::string::npos ? std::string::npos : numEnd - 6);
+                rpgMapped = !num.empty() && std::all_of(num.begin(), num.end(),
+                                                        [](char c) { return std::isdigit((unsigned char)c); });
+                if (rpgMapped) {
+                    rpgNext = std::stol(num);
+                    rpgFile = numEnd == std::string::npos ? "" : line.substr(numEnd);
+                }
+            } else if (rpgMapped) {
+                rpgNext++;
+            }
+            out += line;
+            if (nl != std::string::npos) out += '\n';
+            continue;
+        }
+        std::istringstream fields(line.substr(at + marker.size()));
+        std::string alias, target;
+        fields >> alias >> target;
+        if (!isCppIdentifier(alias) || !isCppIdentifier(target) || used.count(alias) ||
+            reservedAliasNames().count(alias))
+            continue;   // the line goes, rather than becoming a blank one
+        std::string decl = line.substr(0, at) + "[[maybe_unused]] auto& " + alias + " = " + target + ";\n";
+        if (rpgMapped && rpgNext > 1)
+            out += "#line " + std::to_string(rpgNext - 1) + rpgFile + "\n" + decl +
+                   "#line " + std::to_string(rpgNext) + rpgFile + "\n";
+        else
+            out += decl;
+    }
     return out;
 }
 
@@ -1228,6 +1364,17 @@ void CodeGen::visit(Program& node) {
         } else {
             out_ << type_name << " " << ds->name << ";\n";
         }
+        emitDebugAlias(ds->name);
+    }
+    // *INLR and *IN01-*IN99, under names a debugger can take: inlr, in[50].
+    {
+        auto taken = [&](const std::string& n) {
+            if (global_decl_names_.count(n)) return true;
+            for (auto* s : ds_stmts) if (static_cast<DclDS*>(s)->name == n) return true;
+            return false;
+        };
+        if (!taken("INLR")) emitDebugAlias("inlr", "rpg_inlr");
+        if (!taken("IN"))   emitDebugAlias("in", "rpg_indicators");
     }
 
     for (auto* s : global_decls) {
@@ -1238,7 +1385,10 @@ void CodeGen::visit(Program& node) {
     // BASED data structures, after the fields their pointers may be.
     for (auto* s : ds_stmts) {
         auto* ds = dynamic_cast<DclDS*>(s);
-        if (!ds->based_ptr.empty() && !ds->is_template) emitBasedDsInstance(*ds);
+        if (!ds->based_ptr.empty() && !ds->is_template) {
+            emitBasedDsInstance(*ds);
+            emitDebugAlias(ds->name);
+        }
     }
     // INZ on the program's data structures: run before main, after every
     // global and constant an initial value could name.
@@ -1421,6 +1571,7 @@ void CodeGen::visit(Program& node) {
         out_ << "int main() {\n";
     }
     indent_ = 1;
+    emitGlobalDebugAliases();
 
     // Anything a file-scope declaration needed to *run* rather than declare.
     for (const auto& dline : deferred_init_) {
@@ -1887,6 +2038,7 @@ void CodeGen::visit(DclProc& node) {
     // own status (103 for a VALUE parameter too small: test239).
     emitIndent(); out_ << "try {\n";
     indent_ = base + 2;
+    for (const auto& p : node.interface.params) emitDebugAlias(p.name);
     if (std::any_of(node.body.begin(), node.body.end(),
                     [](const std::unique_ptr<Statement>& s) { return dynamic_cast<BegSR*>(s.get()); })) {
         emitIndent(); out_ << "bool __sr_ret = false;\n";
@@ -2280,6 +2432,7 @@ void CodeGen::visit(DclC& node) {
     } else {
         out_ << "constexpr int " << node.name << " = " << emitExpr(*node.value) << ";\n";
     }
+    if (at_file_scope_ || in_procedure_) emitDebugAlias(node.name);
 }
 
 int CodeGen::operandDecimals(const rpg::Expression* expr) const {
@@ -2348,6 +2501,17 @@ int CodeGen::editDigits(const FieldAttrs& a) {
 }
 
 void CodeGen::visit(DclS& node) {
+    emitDclS(node);
+    // A program-level field (in the module globals' namespace) or a
+    // procedure's local: not a TEMPLATE, which has no storage; not an *ENTRY
+    // parameter, which is the entry function's own; not IMPORT/EXPORT,
+    // declared outside the namespace.
+    if (node.is_template || entry_params_.count(node.name) || node.is_import || node.is_export)
+        return;
+    if (at_file_scope_ || in_procedure_) emitDebugAlias(node.name);
+}
+
+void CodeGen::emitDclS(DclS& node) {
     // LIKE(name): the field takes the referenced declaration's type,
     // length and scale -- a standalone field, or a subfield at any depth,
     // LIKE(ds.field) or LIKE(ds.inner.field) -- and is then declared like
@@ -3897,7 +4061,7 @@ void CodeGen::visit(DclDS& node) {
 // pointer's address and follows it as it changes (emitBasedDsInstance).
 void CodeGen::emitBasedDs(DclDS& node) {
     based_ds_len_[node.name] = emitViewStruct(node, true);
-    if (in_procedure_) emitBasedDsInstance(node);
+    if (in_procedure_) { emitBasedDsInstance(node); emitDebugAlias(node.name); }
 }
 
 // The view struct for a BASED data structure (root: its bytes are at the
@@ -4102,6 +4266,7 @@ void CodeGen::emitLocalDsInstance(const DclDS& node) {
         if (!(node.dim > 0 && node.dim_type != 0))
             emitDsInit(node.name, node.like_ds.empty() ? node.name : node.like_ds, *layout,
                        dft, subf, node.dim > 0);
+    emitDebugAlias(node.name);
 }
 
 const DclDS* CodeGen::dsInitPlan(const DclDS& ds, bool& dft, bool& subf) const {
@@ -4422,6 +4587,7 @@ void CodeGen::visit(BegSR& node) {
         // directly: it sets rpg_sr_returned and leaves the subroutine, and
         // the EXSR that called it returns from the program (visit(ExSR)).
         indent_ = 1;
+        emitGlobalDebugAliases();
         void_return_ = true;
         bool saved_in_sr = in_subroutine_;
         in_subroutine_ = true;

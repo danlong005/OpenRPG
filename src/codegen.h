@@ -229,6 +229,22 @@ private:
     // RPG line at all (DWARF line 0): a closing brace, "} else {", a loop's
     // jump back. A debugger neither stops on it nor steps into it.
     void emitNoLine();
+    // -g: a debugger knows a variable by its C++ name, which is uppercase
+    // (AMT); the RPG programmer types amt. emitDebugAlias marks a line for a
+    // lowercase reference to it ("auto& amt = AMT;"), which
+    // resolveDebugAliases writes out once the whole file is known -- or
+    // drops, when the lowercase name is already in use there, so an alias
+    // never shadows anything the generated code names.
+    void emitDebugAlias(const std::string& alias, const std::string& target);
+    void emitDebugAlias(const std::string& name);
+    // The mainline's variables again, as locals of main() and of the
+    // mainline's subroutines, so a debugger's Locals view shows them there:
+    // they are file-scope C++ variables, which it lists only among the
+    // globals, and those are mostly the C++ library's.
+    void emitGlobalDebugAliases();
+    static std::string resolveDebugAliases(const std::string& code);
+    std::vector<std::pair<std::string, std::string>> global_aliases_;
+    void emitDclS(DclS& node);
     int cur_stmt_line_ = 0; // line of the statement being emitted, for diagnostics
     // IBM i rejects a qualified reference (ds.field) to a DS that is not
     // QUALIFIED; reports it once per DS/field pair.

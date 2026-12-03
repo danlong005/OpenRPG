@@ -141,6 +141,58 @@ compile PGMA
 cmp -s "$L" "$WORK/before" && grep -q 'warning: .vscode/launch.json' "$WORK/log"
 check "unreadable launch.json left as it is" $? "$WORK/log"
 
+# 8. --no-vscode (the OpenRPG extension's compile) writes no .vscode files.
+rm -rf "$WORK/.vscode"
+(cd "$WORK" && "$RPGC" -g --no-vscode PGMA.rpgle -o PGMA > "$WORK/log" 2>&1)
+[ ! -e "$WORK/.vscode" ] && [ -x "$WORK/PGMA" ]
+check "--no-vscode writes no .vscode files" $? "$WORK/log"
+
+# 9. <program>.rpgdbg: each field's RPG type, which the DWARF cannot tell
+#    (PACKED and ZONED are both double, CHAR and VARCHAR both std::string);
+#    LIKE and LIKEDS resolved; a procedure's own scope.
+cat > "$WORK/PGMD.rpgle" <<'RPG'
+**FREE
+DCL-S amt PACKED(7:2);
+DCL-S name VARCHAR(20);
+DCL-S arr INT(10) DIM(3);
+DCL-DS rec QUALIFIED;
+  qty ZONED(5:0);
+END-DS;
+DCL-DS rec2 LIKEDS(rec);
+DCL-PR scale INT(10);
+  x INT(10) VALUE;
+END-PR;
+amt = scale(2);
+*INLR = *ON;
+DCL-PROC scale;
+  DCL-PI *N INT(10);
+    x INT(10) VALUE;
+  END-PI;
+  DCL-S loc LIKE(amt);
+  loc = x;
+  RETURN x * 3;
+END-PROC;
+RPG
+(cd "$WORK" && "$RPGC" -g --no-vscode PGMD.rpgle -o PGMD > "$WORK/log" 2>&1)
+D="$WORK/PGMD.rpgdbg"
+if command -v python3 >/dev/null 2>&1; then
+    python3 -I - "$D" <<'PY'
+import json, sys
+d = json.load(open(sys.argv[1]))
+g, p, s = d["scopes"][""], d["scopes"]["SCALE"], d["structures"]
+assert d["version"] == 1 and d["source"].endswith("PGMD.rpgle")
+assert g["AMT"] == {"type": "PACKED", "digits": 7, "decimals": 2}, g["AMT"]
+assert g["NAME"] == {"type": "VARCHAR", "length": 20}, g["NAME"]
+assert g["ARR"]["dim"] == 3 and g["ARR"]["type"] == "INT"
+assert g["REC"] == {"ds": "REC"} and g["REC2"] == {"ds": "REC"}
+assert s["REC"]["qualified"] and s["REC"]["fields"]["QTY"]["type"] == "ZONED"
+assert p["X"]["parameter"] and p["LOC"]["decimals"] == 2, p
+PY
+else
+    [ -s "$D" ]
+fi
+check "<program>.rpgdbg describes the program's fields" $? "$D"
+
 echo ""
 echo "VS Code files: $PASS passed, $FAIL failed"
 [ "$FAIL" -eq 0 ]

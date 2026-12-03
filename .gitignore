@@ -8,6 +8,8 @@ build/lexer.cpp
 build/parser.cpp
 build/parser.h
 *.dSYM/
+# rpgc -g: the program's debug description, next to the program
+*.rpgdbg
 .vscode/
 /*.cpp
 /*.o

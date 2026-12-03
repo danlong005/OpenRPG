@@ -377,7 +377,9 @@ What `-g` writes in the current folder's `.vscode`:
 - **`launch.json`**: a configuration named `Debug <program>` for each program you compile, next to any others, so several programs can be debugged from one folder. Compiling again only updates the program's path, so arguments or environment you add to its configuration are kept.
 - **`settings.json`**: `"debug.allowBreakpointsEverywhere": true`. VS Code only allows breakpoints in languages an extension declares, and none declares RPG. If you have set it to `false` yourself, rpgc keeps your value and warns.
 
-Both files are edited in place: comments and other settings in them are left as they are. A file rpgc can't read is not touched; rpgc warns and says what to add.
+Both files are edited in place: comments and other settings in them are left as they are. A file rpgc can't read is not touched; rpgc warns and says what to add. `--no-vscode` leaves both alone.
+
+`-g` also writes `<program>.rpgdbg` next to the program: a JSON description of its fields as RPG declares them (type, length, decimals, DIM, data structure layouts, each procedure's parameters and locals), which the debug information itself cannot carry. Debugger front ends read it; the format is described in `src/debug_info.h`.
 
 ---
 

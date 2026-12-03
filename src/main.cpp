@@ -12,6 +12,7 @@
 #include "ast.h"
 #include "codegen.h"
 #include "vscode_config.h"
+#include "debug_info.h"
 #include "conf.h"
 #include "extdesc.h"
 #include "fixed_reader.h"
@@ -493,11 +494,12 @@ int main(int argc, char* argv[]) {
     }
 
     if (argc < 2) {
-        std::cerr << "Usage: rpgc <input.rpgle> [-S|-c] [-g] [--keep-cpp] [-o output] [file.o ...]\n";
+        std::cerr << "Usage: rpgc <input.rpgle> [-S|-c] [-g [--no-vscode]] [--keep-cpp] [-o output] [file.o ...]\n";
         std::cerr << "  -S             Emit C++ source only, do not compile\n";
         std::cerr << "  -c             Compile to object file, do not link\n";
         std::cerr << "  -shared        Build a program others call: NAME.so/.dylib/.dll\n";
         std::cerr << "  -g             Compile with debug info (for GDB/LLDB/VS Code)\n";
+        std::cerr << "  --no-vscode    With -g: do not write .vscode/launch.json or settings.json\n";
         std::cerr << "  --keep-cpp     Keep the intermediate .cpp file after compiling\n";
         std::cerr << "  -o file        Output file (executable, object, or .cpp with -S)\n";
         std::cerr << "  -v, --version  Print version and exit\n";
@@ -510,6 +512,7 @@ int main(int argc, char* argv[]) {
     bool emit_only = false;
     bool keep_cpp = false;
     bool debug_mode = false;
+    bool no_vscode = false;   // the OpenRPG extension needs no .vscode files
     bool compile_only = false;
     bool shared = false;
     std::vector<std::string> extra_objs;
@@ -525,6 +528,8 @@ int main(int argc, char* argv[]) {
             debug_mode = true;
         } else if (strcmp(argv[i], "-o") == 0 && i + 1 < argc) {
             output_file = argv[++i];
+        } else if (strcmp(argv[i], "--no-vscode") == 0) {
+            no_vscode = true;
         } else if (strcmp(argv[i], "--keep-cpp") == 0) {
             keep_cpp = true;
         } else if (!input_file) {
@@ -855,8 +860,16 @@ int main(int argc, char* argv[]) {
         return 1;
     }
 
-    // Generate .vscode/launch.json for VS Code debugging
+    // The program's variables as RPG declares them, for a debugger front end
+    // (src/debug_info.h): <program>.rpgdbg, next to the program.
     if (debug_mode) {
+        std::ofstream dbg(exe_path + ".rpgdbg", std::ios::binary | std::ios::trunc);
+        if (dbg) dbg << rpgc::debugInfoJson(*program, abs_source);
+        if (!dbg) std::cerr << "rpgc: warning: could not write " << exe_path << ".rpgdbg\n";
+    }
+
+    // Generate .vscode/launch.json for VS Code debugging
+    if (debug_mode && !no_vscode) {
         // Resolve absolute path to the output binary
         std::string abs_exe;
         {

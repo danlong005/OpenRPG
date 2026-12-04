@@ -74,8 +74,19 @@ run_test() {
             # Transpile only (-S): the error must come from rpgc itself. A
             # program that rpgc accepts and the C++ compiler then rejects
             # is a bug in rpgc, not a passing error test.
-            if $RPGC -S "$src" -o "$TMPDIR/test${testnum}_err.cpp" 2>"$TMPDIR/test${testnum}_err.txt"; then
+            # In a conditional, so that set -e lets the expected failure through.
+            local rc=0
+            $RPGC -S "$src" -o "$TMPDIR/test${testnum}_err.cpp" 2>"$TMPDIR/test${testnum}_err.txt" || rc=$?
+            if [ "$rc" -eq 0 ]; then
                 echo -e "${RED}FAIL${NC} (should have failed)"
+                FAIL=$((FAIL + 1))
+                FAILURES="$FAILURES\n  Test $testnum ($label)"
+                return
+            fi
+            # A crash is not a rejection: rpgc must report the error and
+            # exit, not die on a signal after reporting it (issue #33).
+            if [ "$rc" -ge 128 ]; then
+                echo -e "${RED}FAIL${NC} (rpgc crashed: exit status $rc)"
                 FAIL=$((FAIL + 1))
                 FAILURES="$FAILURES\n  Test $testnum ($label)"
                 return

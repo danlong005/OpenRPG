@@ -6086,8 +6086,8 @@ std::string CodeGen::resolveOverload(const FuncCall& call) {
 // parameter left out takes *OMIT if it allows that, and *NOPASS ones after
 // the last given are not passed; any other left out is an error, as is a
 // name the procedure has no parameter of, or one given twice.
-void CodeGen::placeNamedArgs(FuncCall& call) {
-    if (call.arg_names.empty()) return;
+bool CodeGen::placeNamedArgs(FuncCall& call) {
+    if (call.arg_names.empty()) return true;
     int line = call.line > 0 ? call.line : cur_stmt_line_;
     std::vector<std::string> names = std::move(call.arg_names);
     call.arg_names.clear();
@@ -6096,11 +6096,11 @@ void CodeGen::placeNamedArgs(FuncCall& call) {
     if (overloads_.count(call.name)) {
         report_semantic_error(line, "Procedure " + call.name + " is overloaded; call it with its "
             "arguments by position, so that they say which procedure is meant");
-        return;
+        return false;
     }
     if (pit != proc_sigs_.end()) sig = &pit->second;
     else if (auto pg = pgm_protos_.find(call.name); pg != pgm_protos_.end()) sig = &pg->second->interface;
-    if (!sig) return;   // reported as not defined
+    if (!sig) return true;   // reported as not defined, by visit(FuncCall)
     const auto& params = sig->params;
     std::vector<std::unique_ptr<Expression>> placed(params.size());
     int last = -1;
@@ -6113,18 +6113,18 @@ void CodeGen::placeNamedArgs(FuncCall& call) {
             if (slot == params.size()) {
                 report_semantic_error(line, "Procedure " + call.name + " has no parameter named " +
                     names[i]);
-                return;
+                return false;
             }
         }
         if (slot >= params.size()) {
             report_semantic_error(line, "Procedure " + call.name + " takes " +
                 std::to_string(params.size()) + " parameters; this call gives more");
-            return;
+            return false;
         }
         if (placed[slot]) {
             report_semantic_error(line, "Parameter " + params[slot].name + " of " + call.name +
                 " is given twice");
-            return;
+            return false;
         }
         placed[slot] = std::move(call.args[i]);
         last = std::max(last, static_cast<int>(slot));
@@ -6136,7 +6136,7 @@ void CodeGen::placeNamedArgs(FuncCall& call) {
                 report_semantic_error(line, "Parameter " + params[k].name + " of " + call.name +
                     " has no value: before a parameter that is given, it can be left out only "
                     "with OPTIONS(*OMIT)");
-                return;
+                return false;
             }
             placed[k] = std::make_unique<Identifier>("nullptr");   // *OMIT
         }
@@ -6148,15 +6148,22 @@ void CodeGen::placeNamedArgs(FuncCall& call) {
         if (!params[k].omit) {
             report_semantic_error(line, "Parameter " + params[k].name + " of " + call.name +
                 " has no value: it can be left out only with OPTIONS(*OMIT) or OPTIONS(*NOPASS)");
-            return;
+            return false;
         }
         out.push_back(std::make_unique<Identifier>("nullptr"));   // *OMIT
     }
     call.args = std::move(out);
+    return true;
 }
 
 void CodeGen::visit(FuncCall& node) {
-    placeNamedArgs(node);
+    // A call whose arguments could not be placed has already been
+    // reported, and some of its arguments were moved out on the way: there
+    // is nothing left to emit it from. Compilation stops after codegen.
+    if (!placeNamedArgs(node)) {
+        expr_ << "0";
+        return;
+    }
     // Check if this is actually an array access
     if (array_vars_.count(node.name) && node.args.size() == 1) {
         expr_ << elemRef(node.name, subExpr(*node.args[0]));

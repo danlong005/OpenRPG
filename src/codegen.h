@@ -301,7 +301,8 @@ private:
     void dsAsChars(std::unique_ptr<Expression>& e);
     void indAsChars(std::unique_ptr<Expression>& e);
     bool checkSubstOperands(BIFCall& bif, bool target, int line);
-    void placeNamedArgs(FuncCall& call);
+    // false: an error was reported, and call.args is no longer usable.
+    bool placeNamedArgs(FuncCall& call);
     std::vector<std::string> listElements(const rpg::DclS& node);
     void checkCallArgs(const std::string& proc, const ProcInterface& sig,
                        const std::vector<std::unique_ptr<Expression>>& args, int line);

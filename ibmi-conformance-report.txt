@@ -1,28 +1,98 @@
 IBM i conformance -- acceptance of the OpenRPG test corpus
 ==============================================================
-compiled : 309
-accepted : 215
-rejected : 94
+compiled : 473
+accepted : 290
+rejected : 183
 
 REJECTIONS GROUPED BY DIAGNOSTIC
 --------------------------------------------------------------
-RNF7030  x24   2 The name or indicator is not defined.
+RNF7030  x52   2 The name or indicator is not defined.
       test11_errors.rpgle
       test11a_missing_semi.rpgle
       test11b_bad_type.rpgle
       test135_fixed_cspec_err_ctllevel.rpgle
       test137_fixed_cspec_err_deferred.rpgle
       test152_fixed_cspec_err_goto_in_free.rpgle
-      ... and 18 more
+      ... and 46 more
 
-RNF7503  x7   1 Expression contains an operand that is not defined.
+RNF5377  x30   1 The end of the expression is expected.
+      test11a_missing_semi.rpgle
+      test11d_bad_expr.rpgle
+      test276_err_data_gen_no_gen.rpgle
+      test277_err_snd_msg_type.rpgle
+      test350_block_comments.rpgle
+      test355_fstring.rpgle
+      ... and 24 more
+
+RNF0604  x21   1 The token is not valid; token is ignored.
+      test353_err_fkey_no_workstn.rpgle
+      test362_regex.rpgle
+      test363_err_regex_literal.rpgle
+      test366_char_nozero.rpgle
+      test367_err_char_nozero_expr.rpgle
+      test372_true_false.rpgle
+      ... and 15 more
+
+RNF0637  x18   1 An operand was expected but was not found; specification is
+      test137_fixed_cspec_err_deferred.rpgle
+      test262_err_dsply_unparen.rpgle
+      test362_regex.rpgle
+      test366_char_nozero.rpgle
+      test367_err_char_nozero_expr.rpgle
+      test372_true_false.rpgle
+      ... and 12 more
+
+RNF7503  x16   1 Expression contains an operand that is not defined.
       test257_err_unqualified_dot.rpgle
       test260_err_decl_after_calc.rpgle
       test261_err_decl_after_calc_proc.rpgle
       test297_err_like_qualified_sibling.rpgle
       test300_err_copy_not_free.rpgle
       test301_err_name_continuation.rpgle
+      ... and 10 more
+
+RNF0312  x15   1 A right parenthesis is expected but is not found.
+      test11e_unmatched_paren.rpgle
+      test360_not_in.rpgle
+      test362_regex.rpgle
+      test363_err_regex_literal.rpgle
+      test386_if_bif.rpgle
+      test387_err_if_bif_types.rpgle
+      ... and 9 more
+
+RNF5347  x8   1 An assignment operator is expected with the EVAL operation.
+      test11_errors.rpgle
+      test152_fixed_cspec_err_goto_in_free.rpgle
+      test173_move_err_free_format.rpgle
+      test179_call_err_free_format.rpgle
+      test349_err_exec_sql_split.sqlrpgle
+      test350_block_comments.rpgle
+      ... and 2 more
+
+RNF3308  x7   1 Keyword name is not valid; the keyword is ignored.
+      test11b_bad_type.rpgle
+      test264_err_pi_no_name.rpgle
+      test354_dcl_s_names.rpgle
+      test400_options_upper_lower.rpgle
+      test415_deprecated.rpgle
+      test420_param_default.rpgle
       ... and 1 more
+
+RNF0274  x7   1 Compiler directive not recognized; directive ignored.
+      test189_fixed_cspec_err_endexec_orphan.sqlrpgle
+      test350_block_comments.rpgle
+      test351_fixed_block_comments.rpgle
+      test352_err_block_comment_open.rpgle
+      test436_message_directive.rpgle
+      test437_err_message_directive.rpgle
+      ... and 1 more
+
+RNF5358  x5   1 The EVAL operation is missing an expression.
+      test119_fixed_free_error.rpgle
+      test353_err_fkey_no_workstn.rpgle
+      test372_true_false.rpgle
+      test373_fixed_true_false.rpgle
+      test434_empty.rpgle
 
 RNF7023  x5   1 The Compiler cannot determine how the program can end.
       test152_fixed_cspec_err_goto_in_free.rpgle
@@ -37,27 +107,72 @@ RNF5063  x4   2 Factor 2 operand must not be an externally described file for
       test219_prog_order_release.sqlrpgle
       test238_rla_field_fit.rpgle
 
-RNF5347  x4   1 An assignment operator is expected with the EVAL operation.
-      test11_errors.rpgle
-      test152_fixed_cspec_err_goto_in_free.rpgle
-      test173_move_err_free_format.rpgle
-      test179_call_err_free_format.rpgle
+RNF0313  x4   6 A colon is expected but is not found; colon assumed.
+      test362_regex.rpgle
+      test418_repeat.rpgle
+      test420_param_default.rpgle
+      test424_binary_literal.rpgle
 
-RNF5377  x4   1 The end of the expression is expected.
-      test11a_missing_semi.rpgle
-      test11d_bad_expr.rpgle
-      test276_err_data_gen_no_gen.rpgle
-      test277_err_snd_msg_type.rpgle
+RNF0314  x4   4 The built-in function does not have a value known at
+      test405_inz_list.rpgle
+      test406_err_inz_list_long.rpgle
+      test407_err_inz_list_value.rpgle
+      test427_foreach_index.rpgle
+
+RNF5141  x3   1 ENDyy is specified without associated structured operation.
+      test183_fixed_cspec_err_endcs_orphan.rpgle
+      test185_fixed_cspec_err_cas_mnemonic.rpgle
+      test433_err_select_operand_when.rpgle
 
 RNF5049  x3   1 The Operation Extender is not valid for the specified
       test241_err_eval_t.rpgle
       test278_err_eval_extender.rpgle
       test279_err_evalr_extender.rpgle
 
+RNF7421  x3   2 Operands are not compatible with the type of operator.
+      test258_err_not_numeric.rpgle
+      test402_dynamic_char.rpgle
+      test434_empty.rpgle
+
+RNF0724  x3   1 The statement type is out of sequence for the main procedure.
+      test260_err_decl_after_calc.rpgle
+      test308_err_opcode_subfield.rpgle
+      test350_block_comments.rpgle
+
+RNF0633  x3   1 An unexpected right parenthesis was encountered; right
+      test264_err_pi_no_name.rpgle
+      test400_options_upper_lower.rpgle
+      test415_deprecated.rpgle
+
+RNF5508  x3   1 End of free-format statement is not blank.
+      test291_err_two_statements_line.rpgle
+      test350_block_comments.rpgle
+      test351_fixed_block_comments.rpgle
+
 RNF0257  x3   1 Form-Type entry for main procedure not valid or out of
       test294_err_spec_order.rpgle
       test300_err_copy_not_free.rpgle
       test61_no_free.rpgle
+
+RNF0623  x3   1 The simple qualified name is not specified correctly.
+      test301_err_name_continuation.rpgle
+      test350_block_comments.rpgle
+      test443_like_nested_subfield.rpgle
+
+RNF0365  x3   2 The third parameter for %SUBST is too big; parameter is
+      test364_subst_nolenchk.rpgle
+      test365_fixed_subst_nolenchk.rpgle
+      test382_err_subst_len_literal.rpgle
+
+RNF0275  x3   3 Field required to be blank is not blank; defaults to blank.
+      test369_if_directive_and_or.rpgle
+      test370_fixed_if_and_or.rpgle
+      test371_err_if_directive.rpgle
+
+RNF0603  x3   4 The keyword requires at least one parameter, but none were
+      test402_dynamic_char.rpgle
+      test403_err_dynamic_char_subf.rpgle
+      test404_err_dynamic_char_pgm.rpgle
 
 RNF5198  x2   1 File in Factor 2 is not allowed for UPDATE or DELETE
       test105_rla_write_upd_del.rpgle
@@ -67,21 +182,13 @@ RNF3438  x2   1 LIKE keyword is expected but not found; definition is
       test11b_bad_type.rpgle
       test301_err_name_continuation.rpgle
 
-RNF3308  x2   1 Keyword name is not valid; the keyword is ignored.
-      test11b_bad_type.rpgle
-      test264_err_pi_no_name.rpgle
-
-RNF0637  x2   1 An operand was expected but was not found; specification is
-      test137_fixed_cspec_err_deferred.rpgle
-      test262_err_dsply_unparen.rpgle
+RNF5177  x2   1 The ENDyy entry is missing for DO, DOUxx, DOWxx, FOR, IFxx,
+      test11c_unmatched_if.rpgle
+      test433_err_select_operand_when.rpgle
 
 RNF5053  x2   1 Resulting-Indicators entry is blank for specified operation;
       test138_fixed_cspec_err_legacy.rpgle
       test187_fixed_cspec_err_comp_noind.rpgle
-
-RNF5141  x2   1 ENDyy is specified without associated structured operation.
-      test183_fixed_cspec_err_endcs_orphan.rpgle
-      test185_fixed_cspec_err_cas_mnemonic.rpgle
 
 RNF5014  x2   1 Operation code is not valid; specification is ignored.
       test185_fixed_cspec_err_cas_mnemonic.rpgle
@@ -99,30 +206,97 @@ RNF0706  x2   1 Directive found outside of /IF group.
       test233_err_stray_endif.rpgle
       test234_err_copy_open_if.rpgle
 
+RNF5346  x2   1 The operation modifies the field, but the field cannot be
+      test247_err_const_assign.rpgle
+      test325_err_const_likeds.rpgle
+
+RNF3431  x2   1 Length of initial value exceeds size of field.
+      test256_err_inz_too_long.rpgle
+      test402_dynamic_char.rpgle
+
 RNF3767  x2   1 The name in positions 7 - 21 does not match the name of the
       test264_err_pi_no_name.rpgle
       test265_err_pi_wrong_name.rpgle
+
+RNF3246  x2   1 More than one prototype matches the call to the prototype
+      test273_err_overload_ambiguous.rpgle
+      test446_overload_ind.rpgle
+
+RNF0203  x2   1 Refer to the compiler listing where this message was first
+      test277_err_snd_msg_type.rpgle
+      test433_err_select_operand_when.rpgle
+
+RNF5343  x2   1 Array has too many omitted indexes; specification is ignored.
+      test281_err_tlookup_not_table.rpgle
+      test409_xfoot_ds_column.rpgle
 
 RNF7416  x2   1 The types of the right and left hand side do not match in the
       test285_err_user_expression.rpgle
       test286_err_assign_type.rpgle
 
-RNF5358  x1   1 The EVAL operation is missing an expression.
-      test119_fixed_free_error.rpgle
+RNF7064  x2   1 The Factor 2 operand of IN or OUT is not a data area.
+      test288_err_dtaara_name_length.rpgle
+      test351_fixed_block_comments.rpgle
 
-RNF5177  x1   1 The ENDyy entry is missing for DO, DOUxx, DOWxx, FOR, IFxx,
-      test11c_unmatched_if.rpgle
+RNF0622  x2   1 A qualified name is not allowed in this context.
+      test301_err_name_continuation.rpgle
+      test350_block_comments.rpgle
 
-RNF0312  x1   1 A right parenthesis is expected but is not found.
-      test11e_unmatched_paren.rpgle
+RNF7535  x2   1 The type and attributes of the parameter do not match those
+      test324_err_proto_mismatch.rpgle
+      test326_err_byref_size.rpgle
+
+RNF0652  x2   1 Library or file name exceeds 10 characters.
+      test332_extfile_usropn.rpgle
+      test334_free_dclf_disk_len.rpgle
+
+RNF1509  x2   2 Procedure-End specification has no associated Procedure-Begin
+      test358_nested_proc.rpgle
+      test359_err_nested_proc_scope.rpgle
+
+RNF1502  x2   2 The Procedure specification ending the previous procedure is
+      test358_nested_proc.rpgle
+      test359_err_nested_proc_scope.rpgle
+
+RNF1331  x2   1 The parameter for keyword OPTION is not valid; parameter is
+      test364_subst_nolenchk.rpgle
+      test365_fixed_subst_nolenchk.rpgle
+
+RNF5413  x2   2 An operand must be specified for a procedure that returns a
+      test372_true_false.rpgle
+      test434_empty.rpgle
+
+RNF5415  x2   1 The procedure returns a value, but no RETURN operation was
+      test372_true_false.rpgle
+      test434_empty.rpgle
+
+RNF3429  x2   2 Initial value is not valid; parameter is ignored.
+      test372_true_false.rpgle
+      test373_fixed_true_false.rpgle
+
+RNF3316  x2   1 The item has already been defined on a Definition
+      test375_err_dup_dcl_s.rpgle
+      test376_err_dup_param_local.rpgle
+
+RNF0364  x2   1 The start position for %SUBST is greater than string length;
+      test383_err_subst_start_literal.rpgle
+      test402_dynamic_char.rpgle
+
+RNF3744  x2   4 The parameter for keyword OPTIONS is not valid; the parameter
+      test400_options_upper_lower.rpgle
+      test401_err_options_upper_ref.rpgle
+
+RNF0262  x2   1 Entry not left-adjusted; defaults to left-adjusted.
+      test451_fixed_err_factor1_not_left.rpgle
+      test452_fixed_err_result_not_left.rpgle
 
 RNF5002  x1   1 Blank Control-Level entry follows Control-Level entry that is
       test135_fixed_cspec_err_ctllevel.rpgle
 
-RNF5007  x1   1 Conditioning-Indicator entry is not valid; defaults to
+RNF5006  x1   1 Not entry is neither N nor blank; defaults to blank.
       test136_fixed_cspec_err_indicator.rpgle
 
-RNF5006  x1   1 Not entry is neither N nor blank; defaults to blank.
+RNF5007  x1   1 Conditioning-Indicator entry is not valid; defaults to
       test136_fixed_cspec_err_indicator.rpgle
 
 RNF0273  x1   1 Compiler not able to open the /COPY or /INCLUDE file;
@@ -158,19 +332,16 @@ RNF5442  x1   1 The ON-EXIT operation is not allowed in a cycle-main
 RNF5094  x1   1 ENDyy entry is missing for a CASxx entry. An END entry is
       test184_fixed_cspec_err_cas_unclosed.rpgle
 
-RNF0274  x1   1 Compiler directive not recognized; directive ignored.
-      test189_fixed_cspec_err_endexec_orphan.sqlrpgle
-
 (no RPG diagnostic - see transcript)  x1   
       test190_fixed_cspec_err_sql_unterminated.sqlrpgle
 
 RNF7547  x1   1 A float variable or literal is not allowed for the operation.
       test194_fixed_cspec_err_move_float.rpgle
 
-RNF5418  x1   1 The operation entry is not allowed in the main source section
+RNF5419  x1   1 *ENTRY PLIST is allowed only in a cycle module.
       test199_fixed_cspec_err_entry_nomain.rpgle
 
-RNF5419  x1   1 *ENTRY PLIST is allowed only in a cycle module.
+RNF5418  x1   1 The operation entry is not allowed in the main source section
       test199_fixed_cspec_err_entry_nomain.rpgle
 
 RNF5119  x1   1 Factor 1 entry of PLIST operation is already defined;
@@ -185,29 +356,14 @@ RNF7505  x1   1 The Time format *USA can not be used with a numeric entry.
 RNF0705  x1   1 The /ENDIF directive is missing for an /IF group.
       test234_err_copy_open_if.rpgle
 
-RNF5346  x1   1 The operation modifies the field, but the field cannot be
-      test247_err_const_assign.rpgle
-
 RNF0552  x1   1 The second parameter for %DIV is not valid; %DIV is ignored.
       test255_err_div_zero_literal.rpgle
-
-RNF3431  x1   1 Length of initial value exceeds size of field.
-      test256_err_inz_too_long.rpgle
-
-RNF7421  x1   2 Operands are not compatible with the type of operator.
-      test258_err_not_numeric.rpgle
-
-RNF0724  x1   1 The statement type is out of sequence for the main procedure.
-      test260_err_decl_after_calc.rpgle
 
 RNF0725  x1   1 The statement type is out of sequence for the subprocedure.
       test261_err_decl_after_calc_proc.rpgle
 
 RNF7016  x1   1 Display Length is greater than maximum allowed.
       test263_err_dsply_too_long.rpgle
-
-RNF0633  x1   1 An unexpected right parenthesis was encountered; right
-      test264_err_pi_no_name.rpgle
 
 RNF5403  x1   1 The prototyped call cannot be used in an expression because
       test264_err_pi_no_name.rpgle
@@ -227,9 +383,6 @@ RNF3551  x1   1 END-XX is not expected.
 RNF3244  x1   1 Return type of parameter of OVERLOAD keyword does not match
       test272_err_overload_return.rpgle
 
-RNF3246  x1   1 More than one prototype matches the call to the prototype
-      test273_err_overload_ambiguous.rpgle
-
 RNF3245  x1   1 No prototype in the OVERLOAD keyword matches the parameters
       test274_err_overload_no_match.rpgle
 
@@ -239,16 +392,10 @@ RNF5449  x1   1 The third operand of DATA-INTO must be %PARSER.
 RNF5454  x1   1 The third operand of DATA-GEN must be %GEN.
       test276_err_data_gen_no_gen.rpgle
 
-RNF0203  x1   1 Refer to the compiler listing where this message was first
-      test277_err_snd_msg_type.rpgle
-
 RNF0592  x1   1 The second parameter for %LOOKUPxx must be a sequenced array.
       test280_err_lookup_unsequenced.rpgle
 
 RNF0597  x1   1 The second parameter for %TLOOKUPxx is not valid.
-      test281_err_tlookup_not_table.rpgle
-
-RNF5343  x1   1 Array has too many omitted indexes; specification is ignored.
       test281_err_tlookup_not_table.rpgle
 
 RNF7563  x1   1 The expression is not valid for assignment to built-in
@@ -256,9 +403,6 @@ RNF7563  x1   1 The expression is not valid for assignment to built-in
 
 RNF7091  x1   1 The Factor 2 operand is a Local-Data Area for UNLOCK
       test287_err_unlock_lda.rpgle
-
-RNF7064  x1   1 The Factor 2 operand of IN or OUT is not a data area.
-      test288_err_dtaara_name_length.rpgle
 
 RNF0653  x1   1 Library or object name exceeds 10 characters.
       test288_err_dtaara_name_length.rpgle
@@ -268,9 +412,6 @@ RNF5056  x1   1 Either the error indicator or the E operation extender must
 
 RNF7523  x1   1 Operation-Code extender D, T and Z are not allowed with a
       test290_err_test_d_on_date.rpgle
-
-RNF5508  x1   1 End of free-format statement is not blank.
-      test291_err_two_statements_line.rpgle
 
 RNF5191  x1   1 The Result-Field is not a data structure when Factor 2 is a
       test292_err_write_program_described.rpgle
@@ -290,10 +431,10 @@ RNF7512  x1   1 The Result-Field entry is too small to contain a complete
 RNF3555  x1   1 The keyword is not allowed in fixed-form definitions. The
       test298_err_fixed_pos.rpgle
 
-RNF5023  x1   1 Factor 2 operand is not specified for this operation.
+RNF5009  x1   1 Factor 1 operand is required for specified operation.
       test299_err_cab_no_factors.rpgle
 
-RNF5009  x1   1 Factor 1 operand is required for specified operation.
+RNF5023  x1   1 Factor 2 operand is not specified for this operation.
       test299_err_cab_no_factors.rpgle
 
 RNF5001  x1   1 Control-Level entry is not valid; defaults to previous
@@ -302,20 +443,101 @@ RNF5001  x1   1 Control-Level entry is not valid; defaults to previous
 RNF5375  x1   1 The Operation Code is followed by data which is not valid.
       test300_err_copy_not_free.rpgle
 
-RNF0622  x1   1 A qualified name is not allowed in this context.
-      test301_err_name_continuation.rpgle
-
 RNF0289  x1   1 Entry contains data that is not valid; only valid data is
       test301_err_name_continuation.rpgle
 
-RNF0623  x1   1 The simple qualified name is not specified correctly.
-      test301_err_name_continuation.rpgle
+RNF0355  x1   1 The second parameter of %EDITC is not a character constant of
+      test304_err_editc_variable.rpgle
+
+RNF7260  x1   1 The Factor 2 operand is not valid for the specified
+      test307_err_opcode_name_assign.rpgle
+
+RNF5008  x1   1 Factor 1 operand is not valid; defaults to blanks.
+      test307_err_opcode_name_assign.rpgle
+
+RNF3556  x1   1 END-XX statement missing for a group containing free-form
+      test308_err_opcode_subfield.rpgle
+
+RNF3301  x1   1 The Name entry is not valid; specification ignored.
+      test309_err_not_name.rpgle
+
+RNF0955  x1   3 Item is not valid as the left-hand side of an EVAL operation.
+      test350_block_comments.rpgle
+
+RNF5507  x1   2 A semi-colon is not specified at the end of a free-format
+      test351_fixed_block_comments.rpgle
+
+RNF7259  x1   1 The Factor 1 operand is not valid for the specified
+      test351_fixed_block_comments.rpgle
+
+RNF0701  x1   2 The conditional expression is not valid.
+      test369_if_directive_and_or.rpgle
+
+RNF0361  x1   1 The first parameter for %SUBST is not valid; built-in
+      test381_err_subst_target_num.rpgle
+
+RNF5408  x1   1 *OMIT is not valid for the parameter.
+      test395_err_omit_value.rpgle
+
+RNF3753  x1   2 OPTIONS(*OMIT), OPTIONS(*VARSIZE), and OPTIONS(*NULLIND) are
+      test395_err_omit_value.rpgle
+
+RNF0555  x1   1 The parameter for %XFOOT is not valid; %XFOOT is ignored.
+      test409_xfoot_ds_column.rpgle
+
+RNF0747  x1   1 The operand is not valid following the 'IN' operator.
+      test409_xfoot_ds_column.rpgle
+
+RNF7591  x1   1 An operand of a qualified name expression is not valid.
+      test409_xfoot_ds_column.rpgle
+
+RNF0528  x1   1 Index is not allowed for name that is not an array; index is
+      test410_err_ds_column_not_array.rpgle
+
+RNF0571  x1   1 The second parameter for %LOOKUPxx is not valid.
+      test410_err_ds_column_not_array.rpgle
+
+RNF0267  x1   1 Character literal has missing trailing apostrophe; trailing
+      test415_deprecated.rpgle
+
+RNF3312  x1   1 A keyword is specified more than once for a definition;
+      test415_deprecated.rpgle
+
+RNF1507  x1   1 A keyword is not recognized; the keyword is ignored.
+      test415_deprecated.rpgle
+
+RNF3749  x1   1 Keyword is not allowed for a prototype definition; keyword is
+      test415_deprecated.rpgle
+
+RNF5407  x1   1 More parameters were passed in the prototyped call than are
+      test415_deprecated.rpgle
+
+RNF3766  x1   1 Too many parameters specified in the procedure interface;
+      test415_deprecated.rpgle
+
+RNF0316  x1   1 Too few parameters are specified for this built-in function;
+      test416_lookup_kds.rpgle
+
+RNF5136  x1   1 Factor 1 operand or Result-Field operand not specified for
+      test422_progname.rpgle
+
+RNF0317  x1   2 Too many parameters are specified for this built-in function.
+      test429_compare_proc.rpgle
+
+RNF0572  x1   1 The third parameter for %LOOKUPxx is not valid.
+      test429_compare_proc.rpgle
+
+RNF5106  x1   2 Data structure array must be specified in the form
+      test429_compare_proc.rpgle
+
+RNF7451  x1   1 A built-in function is not defined; built-in function is
+      test430_err_compare_proc.rpgle
+
+RNF5249  x1   1 WHEN found outside of SELECT group.
+      test433_err_select_operand_when.rpgle
 
 RNF3529  x1   1 Keyword is not allowed for a program-described data
       test63_prefix.rpgle
-
-RNF0604  x1   5 The token is not valid; token is ignored.
-      test85_getenv.rpgle
 
 REJECTED FILES
 --------------------------------------------------------------
@@ -410,6 +632,95 @@ REJECTED FILES
   test299_err_cab_no_factors.rpgle              RNF5009,RNF5023
   test300_err_copy_not_free.rpgle               RNF0257,RNF5001,RNF5014,RNF5375,RNF7030,RNF7503
   test301_err_name_continuation.rpgle           RNF0289,RNF0622,RNF0623,RNF3438,RNF7030,RNF7503
+  test304_err_editc_variable.rpgle              RNF0355
+  test307_err_opcode_name_assign.rpgle          RNF5008,RNF7260
+  test308_err_opcode_subfield.rpgle             RNF0724,RNF3556,RNF7030,RNF7503
+  test309_err_not_name.rpgle                    RNF3301
+  test324_err_proto_mismatch.rpgle              RNF7535
+  test325_err_const_likeds.rpgle                RNF5346
+  test326_err_byref_size.rpgle                  RNF7535
+  test332_extfile_usropn.rpgle                  RNF0652
+  test334_free_dclf_disk_len.rpgle              RNF0652
+  test349_err_exec_sql_split.sqlrpgle           RNF5347,RNF7030
+  test350_block_comments.rpgle                  RNF0274,RNF0622,RNF0623,RNF0724,RNF0955,RNF5347,RNF5377,RNF5508,RNF7030,RNF7503
+  test351_fixed_block_comments.rpgle            RNF0274,RNF5347,RNF5507,RNF5508,RNF7030,RNF7064,RNF7259
+  test352_err_block_comment_open.rpgle          RNF0274
+  test353_err_fkey_no_workstn.rpgle             RNF0604,RNF5358
+  test354_dcl_s_names.rpgle                     RNF3308,RNF7030,RNF7503
+  test355_fstring.rpgle                         RNF5377,RNF7030,RNF7503
+  test356_err_fstring_open.rpgle                RNF5377,RNF7030
+  test357_err_fstring_empty.rpgle               RNF5377,RNF7030
+  test358_nested_proc.rpgle                     RNF1502,RNF1509,RNF7030,RNF7503
+  test359_err_nested_proc_scope.rpgle           RNF1502,RNF1509
+  test360_not_in.rpgle                          RNF0312,RNF5377
+  test362_regex.rpgle                           RNF0312,RNF0313,RNF0604,RNF0637,RNF5377
+  test363_err_regex_literal.rpgle               RNF0312,RNF0604,RNF5377
+  test364_subst_nolenchk.rpgle                  RNF0365,RNF1331
+  test365_fixed_subst_nolenchk.rpgle            RNF0365,RNF1331
+  test366_char_nozero.rpgle                     RNF0604,RNF0637
+  test367_err_char_nozero_expr.rpgle            RNF0604,RNF0637
+  test369_if_directive_and_or.rpgle             RNF0275,RNF0701
+  test370_fixed_if_and_or.rpgle                 RNF0275
+  test371_err_if_directive.rpgle                RNF0275
+  test372_true_false.rpgle                      RNF0604,RNF0637,RNF3429,RNF5358,RNF5377,RNF5413,RNF5415,RNF7030
+  test373_fixed_true_false.rpgle                RNF0604,RNF3429,RNF5358,RNF5377,RNF7030
+  test375_err_dup_dcl_s.rpgle                   RNF3316
+  test376_err_dup_param_local.rpgle             RNF3316
+  test377_err_undefined_proc.rpgle              RNF7030,RNF7503
+  test381_err_subst_target_num.rpgle            RNF0361
+  test382_err_subst_len_literal.rpgle           RNF0365
+  test383_err_subst_start_literal.rpgle         RNF0364
+  test386_if_bif.rpgle                          RNF0312,RNF0604,RNF0637,RNF5377
+  test387_err_if_bif_types.rpgle                RNF0312,RNF0604,RNF5377
+  test388_err_if_bif_cond.rpgle                 RNF0312,RNF0604,RNF5377
+  test390_keyword_args.rpgle                    RNF0637,RNF7030
+  test391_err_kwarg_unknown.rpgle               RNF0637,RNF7030
+  test392_err_kwarg_twice.rpgle                 RNF0637,RNF7030
+  test393_err_kwarg_missing.rpgle               RNF0637,RNF7030
+  test394_err_kwarg_order.rpgle                 RNF0637,RNF7030
+  test395_err_omit_value.rpgle                  RNF3753,RNF5408
+  test397_scanrpl_first_last.rpgle              RNF0604,RNF0637
+  test400_options_upper_lower.rpgle             RNF0633,RNF3308,RNF3744
+  test401_err_options_upper_ref.rpgle           RNF3744
+  test402_dynamic_char.rpgle                    RNF0364,RNF0603,RNF3431,RNF7421
+  test403_err_dynamic_char_subf.rpgle           RNF0603
+  test404_err_dynamic_char_pgm.rpgle            RNF0603
+  test405_inz_list.rpgle                        RNF0314
+  test406_err_inz_list_long.rpgle               RNF0314
+  test407_err_inz_list_value.rpgle              RNF0314
+  test409_xfoot_ds_column.rpgle                 RNF0555,RNF0747,RNF5343,RNF7591
+  test410_err_ds_column_not_array.rpgle         RNF0528,RNF0571
+  test411_compcorr.rpgle                        RNF0312,RNF0604,RNF0637,RNF5377
+  test412_err_compcorr_types.rpgle              RNF0312,RNF0604,RNF5377
+  test413_err_compcorr_count.rpgle              RNF0312,RNF0604,RNF5377
+  test415_deprecated.rpgle                      RNF0267,RNF0312,RNF0633,RNF1507,RNF3308,RNF3312,RNF3749,RNF3766,RNF5407
+  test416_lookup_kds.rpgle                      RNF0312,RNF0316,RNF0637,RNF5377
+  test417_err_lookup_kds_field.rpgle            RNF0637
+  test418_repeat.rpgle                          RNF0312,RNF0313,RNF0604,RNF0637,RNF5377
+  test419_err_repeat_fig.rpgle                  RNF0312,RNF0604,RNF5377
+  test420_param_default.rpgle                   RNF0312,RNF0313,RNF0604,RNF3308,RNF5377
+  test421_err_param_default_required.rpgle      RNF3308
+  test422_progname.rpgle                        RNF0604,RNF0637,RNF5136
+  test424_binary_literal.rpgle                  RNF0313,RNF5377,RNF7030,RNF7503
+  test425_err_binary_literal.rpgle              RNF5377,RNF7030
+  test427_foreach_index.rpgle                   RNF0314,RNF5377,RNF7030
+  test428_err_foreach_index_type.rpgle          RNF5377,RNF7030
+  test429_compare_proc.rpgle                    RNF0317,RNF0572,RNF5106,RNF5377
+  test430_err_compare_proc.rpgle                RNF5377,RNF7030,RNF7451
+  test432_when_is_not.rpgle                     RNF5347,RNF7030
+  test433_err_select_operand_when.rpgle         RNF0203,RNF5141,RNF5177,RNF5249
+  test434_empty.rpgle                           RNF0604,RNF5358,RNF5377,RNF5413,RNF5415,RNF7030,RNF7421
+  test435_hex_bifs.rpgle                        RNF0604
+  test436_message_directive.rpgle               RNF0274
+  test437_err_message_directive.rpgle           RNF0274
+  test438_fixed_message_directive.rpgle         RNF0274
+  test443_like_nested_subfield.rpgle            RNF0623,RNF7030,RNF7503
+  test444_err_like_no_subfield.rpgle            RNF7030
+  test446_overload_ind.rpgle                    RNF3246
+  test449_err_ind_never_set.rpgle               RNF7030,RNF7503
+  test450_fixed_err_ind_never_set.rpgle         RNF7030
+  test451_fixed_err_factor1_not_left.rpgle      RNF0262
+  test452_fixed_err_result_not_left.rpgle       RNF0262
   test61_no_free.rpgle                          RNF0257,RNF7023
   test63_prefix.rpgle                           RNF3529,RNF7030,RNF7503
   test85_getenv.rpgle                           RNF0604

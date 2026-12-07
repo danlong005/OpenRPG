@@ -5,140 +5,140 @@
    "rpgc": "accept",
    "sha256": "fed3842fbbae69922b16fb50b09ecd4d4da297ffb2705aaabc08383bc3e5424d",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "ADDTWO.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "3bc3409889a69747f23075f7be45069c595f6566fee395215726d8f2ceff606e",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "COPYBACK.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "0c46cde0f26badf7b5307df39d964a772814aad8ef042972c5c69f1e44e50909",
    "verdict": "accept",
-   "verified": "2026-10-21"
+   "verified": "2026-12-07"
   },
   "NETPAY.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "4055a6e736b924d355f47397847c9ede7090d7085a68a968e78801e22c9c0ec5",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "PGMFAIL.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "28c91ffac468eecc306eb40994b76201803347e1becbe3c9c737aacd5946fc49",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "PGMTYPES.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "9cfc2ffabae909ee717b17b76faaac13f585d1529fa0160e7cdb2a1c7c1b6323",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test01_hello.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "e69f4962b809737e82c97fc7589d93e577e3cd2d2fbe65d067a5bd7e552cd56a",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test02_arithmetic.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "dea2d9696497d3f2fa6335d30f6b128928abd4dafaaede7e1631d941fe770a84",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test03_types.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "ce99cf73d6a6cd4122cbe33312eed617b06713715c95f7374d649ef2f908e208",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test04_bifs.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "3b352119f3f24331af9eb6e72349a86162fc674e0e7fc656773a08fa417d5f96",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test05_if.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "39e42a6fbd7a65b717182fd82984ca5443fbc94bb14ccad3515d134d333326bb",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test06_loops.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "bc0c9b494a3e2261549da8be3214e5485892cad03c38efd91f3a9241d3337bc9",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test07_select.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "839d605c26c2714f47aa25c1a35d95f911115b4d0c2b6794ad1c1557c32bb78a",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test08_procedures.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "111d5b993b81db6dac435f2aad1e3c0ee1484a6c697c2ddecbd97bd26ea68879",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test09_datastructs.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "c25152dda4ecb254ed1d46f1ca58d612a041cda802f0303a89b5bfe8a98441fa",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test100_data_gen.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "23e92d600a5ebefc0fea433f674244725822908c1cb59251da304a97a5645d52",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test101_user.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "c6a87c6420c44ce7223c5261267e33d1fd31fcb5f45ad7b8988698f368ab19a0",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test102_snd_msg.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "59fc0740b1bbf0c88e6524773020e59c11e1c5c0f678007ed366a2b17ebccc5e",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test103_rla_chain.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "19d352058bb6799099e309392e86f4b8924aed8addbd35ee7cd80844f655f3c8",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test104_rla_read.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b663cc483185173fb518bfd999a7c65ad4f12110ba810c2ac2b5892ce974048c",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test105_rla_write_upd_del.rpgle": {
    "codes": [
@@ -170,105 +170,105 @@
    "rpgc": "accept",
    "sha256": "3acbcb378da0c68d8b7969a6a92ec561766217adc9dd5ea78abcf8bdef3c6abf",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test106_rla_setll_reade.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d29cf378c46a2c5939b280b26184b0caf372e5d59f03c528bbbbdf5a688897b5",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test107_sql_conf.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "fa2cc66b3a2f43f4eae8034cc05e62644c8c2b2aa3e189d243db0d3db6f776d2",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test108_rla_conf.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "ccf95e9c64b02ef869930971867c96c1bfda66c617845b78c8a6bb6bd88cf41e",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test109_sql_indicator.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "afab1eb6313fd257282edca29632d28ca8bade868ea3af7dcccc639ebc52d61a",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test10_bifs_expanded.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "aa22cf06f5cdf111b140ef3dfbf028f0e3bf07b2e9a08dc3fb2e37628493296d",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test110_overload.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "05e1aba8ba2f4d96d29eaba2cf6ea1b7b5c01d785ed84dc4bad9b91bf3b0751f",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test111_elem_alloc.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "68386d570019a019a517bf0d27d06f6496a087f0a6109b61c99bcf489a834e3f",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test112_data_into_csv.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d2c210af59ae16b9e6fab7c6e8d213c9a77a27e41b10b745b4c20fbbcb9c80cd",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test113_data_gen_csv.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d48f01fc80d0e66921aacde3cdc2587f93055af5ec983ea8a2973edfe59ee540",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test114_data_into_json_parser.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "59b4532bd40f844abb17d03893b1997d2557d4dbde90752e45bf8404303769f3",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test115_dump.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "dea3f00b4919299fe3db3cad37f1bdb8c8918be0e5d39895a6c705f89df5cabf",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test116_fixed_hd.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "2d908398eeaa538d2f7c781bfae2937bb7cd6b579a1f1cf9e821d464a2e5d6b7",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test117_fixed_free_hello.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "35b853e51274958bed474d8a0c0e728d324ddae1d28bc12b29987b84e836f5a1",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test118_fixed_rla_chain.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7c75a4394209aac9d1874272d261bd055c3f56f0fa9d5f750277184f0d49630d",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test119_fixed_free_error.rpgle": {
    "codes": [
@@ -287,7 +287,7 @@
    "rpgc": "reject",
    "sha256": "46abf9772d40eeb107065fe8df59f0de89be0ba77eb7f3d589a3f5fec5428851",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test11_errors.rpgle": {
    "codes": [
@@ -319,7 +319,7 @@
    "rpgc": "reject",
    "sha256": "7721bdebfdd52044066ba9e77efdf2aeb7445139538a8928a2376404a9f1fbe3",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test11a_missing_semi.rpgle": {
    "codes": [
@@ -345,7 +345,7 @@
    "rpgc": "reject",
    "sha256": "315fd9bbe849d83f4dc38ed81766f1afce9819fa5cb9196e82d12abf49c1784a",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test11b_bad_type.rpgle": {
    "codes": [
@@ -378,7 +378,7 @@
    "rpgc": "reject",
    "sha256": "a7a4945668f14e5bf2f9bec7d4f151438098962a938bc20f90940e5fa6408a69",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test11c_unmatched_if.rpgle": {
    "codes": [
@@ -397,7 +397,7 @@
    "rpgc": "reject",
    "sha256": "a243aeddb42a64dfd19e6aca1c4936d3718e001fb6e609a8b9de92943c66a4af",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test11d_bad_expr.rpgle": {
    "codes": [
@@ -416,7 +416,7 @@
    "rpgc": "reject",
    "sha256": "8dbe463c9db90411c389719d1024309bf5c1a4e74ae64f516e8dd7e881bdda84",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test11e_unmatched_paren.rpgle": {
    "codes": [
@@ -435,119 +435,119 @@
    "rpgc": "reject",
    "sha256": "797df5768ad5bbcb75ee26c683b2248e16afe84272ffeb5f7e7849d1f49f14f5",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test120_fixed_varchar.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "3b0dbd8d4466705ba85ccd1ff838228301ab08051f04a309b8453a68413956e5",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test121_fixed_varchar_subfield.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "33def5c1c7fe7c63448e29c93e2d1fb17333d00db6de326541a7fd4dc85370cd",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test122_fixed_rla_chain_varchar.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "2829fa57ed58f51c3817434b0754c9dc45575fb7e6338bc8beec51bac31436bf",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test123_fixed_ds_dim.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "ec18b308b77ca6dfd049d2557254bceb8e824f8b1f3679d7071fd651e4dab564",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test124_fixed_overlay.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "a3957c29d11db19dac28d784b132b5774dfadabfbeda7177e161222c8d82b504",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test125_fixed_cspec_if.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "9abea2db289705bdb16399cfd089785b13fec97de4b10ae749d42311e4bfc13a",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test126_fixed_cspec_dow_dou.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "a67061c6f8d18020270a5a46638ae17b8d9fe9b9f51c3f9e1236edf208cd091f",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test127_fixed_cspec_for.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "4429b10c1355a2d15b7fdf08cf8e17d6e0c1b991c56dc7d5bebd0190d357975b",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test128_fixed_cspec_select.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "f9e888dfc9eeaad1477a3357751234bebb451923e4832377ac85bed5aa004538",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test129_fixed_cspec_subr.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "f864263af59efbc51b5ab64489d2264756a760b35e95ca4b1938d0cbf4d1a954",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test12_monitor.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "8d44e83f4c1f1dc67bd2712c11050f9163713824833dc1e72ffb5b6d03817602",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test130_fixed_cspec_eval_callp.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "21794190e7496ece89a2873c94af60156f9a32f5e0017db2396fb5386afb6532",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test131_fixed_cspec_clear_sorta.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7abeee696d63e461c16a15aafb2a0ecb3516266f43907b00f87e07aa5b462327",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test132_fixed_cspec_monitor.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "c4c508b2501ae4a222eeab0f473444f346209c6778daa3b7525a7145117ee22d",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test133_fixed_cspec_continuation.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "83ab1cbf31a2da7af598d8a2db9e2b2bdcad71eabb45b79b4773dd634852908a",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test134_fixed_cspec_mixed_free.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "e8161c77a816606668da50422ffd66ba200ffbf62f9feaf46434ed2fe5426bf6",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test135_fixed_cspec_err_ctllevel.rpgle": {
    "codes": [
@@ -573,7 +573,7 @@
    "rpgc": "reject",
    "sha256": "db9c24a7c4ca57664bce758284eb3461521e73163fd41e56c72b53fffa1d05d9",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test136_fixed_cspec_err_indicator.rpgle": {
    "codes": [
@@ -599,7 +599,7 @@
    "rpgc": "reject",
    "sha256": "147e675730302f37c7707edf0f1b8813a0590ed3a450f301b95ffe36c809c443",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test137_fixed_cspec_err_deferred.rpgle": {
    "codes": [
@@ -625,7 +625,7 @@
    "rpgc": "reject",
    "sha256": "97bba98ef7cc94dc57f4e1ded12546a0b0efa3a282c941abafcda82b42d8f303",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test138_fixed_cspec_err_legacy.rpgle": {
    "codes": [
@@ -644,42 +644,42 @@
    "rpgc": "reject",
    "sha256": "97eff20ba211ba41cca87af43a78344ee4e23b27bde0fa3d4004cb3b2c1b20e7",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test139_fixed_copy_dspec.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "0405bee3ed21585fcb52d07fa51f6640a36d5c25d8153e77659655a847e28ef2",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test13_subroutines.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "4e544ab89f84b6a274fc7e979e0e19f7ff0a4f8f1874284a3a8fb7a9d12fc4a4",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test140_fixed_copy_cspec.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "a059378740b7ee8fe5fd8106642d2c370dbc8649853c778fa82ec38e5fa605de",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test141_fixed_copy_nested.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "1152b26455ccb0fa5cf5a007f2ab25bcf8d50b781f211c37190b78f73bf38427",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test142_fixed_copy_in_free.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "81af51af8cfa1604fb9a9217b45acee6cf93f5a3f7cae80e64b06105d5691c88",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test143_fixed_copy_err_missing.rpgle": {
    "codes": [
@@ -698,21 +698,21 @@
    "rpgc": "reject",
    "sha256": "2812bb9654834cfd0f0a5093a3fcdf7db35c8989c9680ba310bb8f208d30cf28",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test144_fixed_cspec_chain.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "94dfa622c07e8bab8b5da6ac6452147a7e4a6245424e43e048304e1c22378f8e",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test145_fixed_cspec_read.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "6b2b7a822013d1117b32d1c0357a4ec5781ba58c100276c4928830ca9a6f7a58",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test146_fixed_cspec_write_upd_del.rpgle": {
    "codes": [
@@ -744,49 +744,49 @@
    "rpgc": "accept",
    "sha256": "862e08e19961fda38aaaf1137623736decc8add8201524b17a86faaf731d2340",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test147_fixed_cspec_setll_reade.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d35384f96419ffc12be71bb63e5963eaea1dc88c5da19a4301860fca767bbe04",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test148_fixed_cspec_goto_tag.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "10dd6290c218babd31ec422da6ad4612049591dedd09e7d7b571f569456ba128",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test149_fixed_cspec_goto_in_begsr.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "6430806a8d6623a1e26509fbf5bc0e261e70a941b0ee930a261dd394c0b0cd26",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test14_indicators.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "c5db3881b1dd2dcea8c99fef4bf3d355281a19d7d4404f30dfb68c2434f732c4",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test150_fixed_cspec_arith.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "8b4c330ff8d3de2def89e31b9df32a55ee69a8d455379ad6a5fa61259a6f5b92",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test151_fixed_cspec_zadd_zsub.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "9316c2df41c299133649a17425e1aeca403a1950c0fdace0ab1fdb3bd5679196",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test152_fixed_cspec_err_goto_in_free.rpgle": {
    "codes": [
@@ -819,7 +819,7 @@
    "rpgc": "reject",
    "sha256": "642734e28c2f983443f0d5043430c2c36fdd23cf556f94a8461dc647734f987b",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test153_fixed_cspec_err_call_deferred.rpgle": {
    "codes": [
@@ -845,56 +845,56 @@
    "rpgc": "reject",
    "sha256": "39f3f66ef12dac1288d5f95505cf571966ceb5240d427f8685b3486ee6d93ec6",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test154_fixed_ispec_single.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7787dfdc55328f3ddc6d4c9649a06cb88c0b23636ba499644307de94587baa3c",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test155_fixed_ispec_multi.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d39cd6b534849e4edf378b6ac059976d610241fa764a7f972d1e5481e7012836",
    "verdict": "accept",
-   "verified": "2026-10-21"
+   "verified": "2026-12-07"
   },
   "test156_fixed_ispec_field_ind.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "a94600c82a63bbfe586010a08e7c054f45ab707816941b1313da99bdcc2ea09d",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test157_fixed_ispec_update.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "114344dedb66d762238990367a3d0d822b9ca57664b4d91228ec1d903dfcf91f",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test158_fixed_ospec_editcode.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "711478a44ff14f02ebfef5987f55e0c78acabff0bc17248c54dd82621b65b514",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test159_fixed_ispec_zone.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "2ffbcf3575962ce7c19b591116ec8963b2dd0155a1527c6bae6122c1434da47c",
    "verdict": "accept",
-   "verified": "2026-10-21"
+   "verified": "2026-12-07"
   },
   "test15_dou.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "6753abba7a2acf88ebc3a3ed9771ca931a9e185b5caf36501945e016a05856a0",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test160_fixed_ispec_err_matching.rpgle": {
    "codes": [
@@ -913,35 +913,35 @@
    "rpgc": "reject",
    "sha256": "adeebb4dae0f0df950fd1f0274355096d01191830467f1648c0176cc82137164",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test161_fixed_subf_dim.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "bcc0c136f71311b59774a9a24d4ed05cede70ae67c84525f4d75d6ee062a17fc",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test162_fixed_subf_like.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "2eccfb62c524824aaa05e484ca6090d53677459033de575dc1a11ad029970b2e",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test163_subfield_like_dim.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "3c35ce1adfbcb003d2d1ed93df6c08120f67c4f5c0c920196e7baca102d62e02",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test164_fixed_cspec_cond_ind.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "3c9bf1fd2919bfea62dbfd75528f595be1a71cf6e669f50fbb386fbf50bcce5e",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test165_fixed_cspec_err_cond_block.rpgle": {
    "codes": [
@@ -960,7 +960,7 @@
    "rpgc": "reject",
    "sha256": "37e33281e40a1e46f30f37693e3f03c6d81a886637b2abd0917545d0c4ac9a76",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test166_fixed_cspec_err_cond_ind_name.rpgle": {
    "codes": [
@@ -979,14 +979,14 @@
    "rpgc": "reject",
    "sha256": "6248f8273c18190ee16d7143f33ce3a00f3482bb947fd07ec7923864d7f7ee7d",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test167_fixed_cspec_cond_anor.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "49aa1111c4dec3d87b7b17acba1a417600d40e1d2779687604f6eac29fe05e29",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test168_fixed_cspec_err_anor_orphan.rpgle": {
    "codes": [
@@ -1012,7 +1012,7 @@
    "rpgc": "reject",
    "sha256": "b8ffde7ea0864d4d51055e3711578c3588867f440f7b9ac26c7e12aba2b5c328",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test169_fixed_cspec_err_anor_dangling.rpgle": {
    "codes": [
@@ -1032,21 +1032,21 @@
    "rpgc": "reject",
    "sha256": "c621a864fc11032ce039e117ffb58547a70bbb3b60d5c72579b2856ac63244df",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test16_copy.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "3dd7c3bed7f22da604406adee0ec8f16e65a8b825ba697808408a98754321298",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test170_fixed_cspec_move.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "8767993ae135d4ad65cb6ee0e8b5637488063e3a1dacd15a8f15eeac542f1754",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test171_fixed_cspec_err_move_date_time.rpgle": {
    "codes": [
@@ -1065,7 +1065,7 @@
    "rpgc": "reject",
    "sha256": "3a4a6eebc28aac1704e050d9a62b079487be2a089bb8bfa33b95050d6bebd560",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test172_fixed_cspec_err_move_datefmt.rpgle": {
    "codes": [
@@ -1084,7 +1084,7 @@
    "rpgc": "reject",
    "sha256": "94b3a1466416324b92e7c1d7600c9d5891ad56ce9733a48914c0e8174c6b7096",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test173_move_err_free_format.rpgle": {
    "codes": [
@@ -1111,14 +1111,14 @@
    "rpgc": "reject",
    "sha256": "24c83539ab5410f66c6a376954b60a7ef12d8498e19481a3db803bf7731ff6d0",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test175_fixed_cspec_call_parm.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "a94b47088a9b9d73c273cdfeba989d606f61d213f6e0304d65fb2515fb237aff",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test176_fixed_cspec_err_plist.rpgle": {
    "codes": [
@@ -1137,14 +1137,14 @@
    "rpgc": "reject",
    "sha256": "d6991892865c865ce2b6734b61860f3d146ed838f5cc94389f456eed91f5c7df",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test177_fixed_cspec_call_var.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7b2d89f51efe4848c66510ab15fec8b748fc089b3b9a02143e12df7a8c02b284",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test178_fixed_cspec_err_parm_orphan.rpgle": {
    "codes": [
@@ -1163,7 +1163,7 @@
    "rpgc": "reject",
    "sha256": "d2fc5f80c38cd8c66d038cd193abb1f1a9b109b108e8a4c29b968924cda59cba",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test179_call_err_free_format.rpgle": {
    "codes": [
@@ -1190,21 +1190,21 @@
    "rpgc": "reject",
    "sha256": "05a9f25f7b8b3c4c344a8a6cb6514c2920ae57edf9f661f28f466d4a64956d82",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test17_constants.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "65a012b7988260f7e31d91d341c64616c218f8c543de3de169b555e279dbfb4f",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test180_fixed_cspec_modern_opcodes.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d8dd0d505b9ec76d7380a67074829081122293b6f5ce3393ffe07402c308caeb",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test181_fixed_cspec_err_on_exit.rpgle": {
    "codes": [
@@ -1223,14 +1223,14 @@
    "rpgc": "reject",
    "sha256": "ec872959b63ec82f31f1c85a49d06a5782add5597ac905ef0e01aba26b8e1b07",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test182_fixed_cspec_cas_cab.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d2d6297a46d09a116a00e068c277a8aa40a193e70e8fcf8cf66cf515f3fb1e8f",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test183_fixed_cspec_err_endcs_orphan.rpgle": {
    "codes": [
@@ -1249,7 +1249,7 @@
    "rpgc": "reject",
    "sha256": "43b1a9c8a98dbe7b03f920a0f35b645e9f462856093f25bed90196e3c7fa15fe",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test184_fixed_cspec_err_cas_unclosed.rpgle": {
    "codes": [
@@ -1268,7 +1268,7 @@
    "rpgc": "reject",
    "sha256": "9b3c1abc9254548e6e9f2c8c429992a9894f77d9b3be6b6882b47302228b3273",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test185_fixed_cspec_err_cas_mnemonic.rpgle": {
    "codes": [
@@ -1294,14 +1294,14 @@
    "rpgc": "reject",
    "sha256": "75b5c78267ef068e039c207a5735cfa18e035dcf942d68430a96720cf3598878",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test186_fixed_cspec_comp.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "c6f7cdab4fba8549d2423deb8942750b5ee36e3d74d1345d56d0b1933f662d37",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test187_fixed_cspec_err_comp_noind.rpgle": {
    "codes": [
@@ -1320,14 +1320,14 @@
    "rpgc": "reject",
    "sha256": "ae716889b7b5923887cefca504c5d0a17c9b2b1b31921c1f65e90521c2cdd4c5",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test188_fixed_cspec_exec_sql.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b3c7ddd7a21c8f2472ac9c0090ab49193a22ed1974da152606506ee315611fd2",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test189_fixed_cspec_err_endexec_orphan.sqlrpgle": {
    "codes": [
@@ -1346,14 +1346,14 @@
    "rpgc": "reject",
    "sha256": "ff79b75cebd0788998cc12694de4199ddda11a920fe1a59b224900eaa87868c8",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test18_datetime.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "0c28ed2df823fb68d496a448d9d5143f381e45df2761d8cbf7009d65f7853029",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test190_fixed_cspec_err_sql_unterminated.sqlrpgle": {
    "codes": [],
@@ -1370,28 +1370,28 @@
    "rpgc": "reject",
    "sha256": "2c31e2e9e5f72973eea1e6510e2a1c7a8de599f260e092940f56426f7570e1db",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test191_fixed_cspec_move_num.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "63eb363f81ce89d1f92e2d65749405991aafdf25077614bdc7aebcd5f29c3b69",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test192_fixed_cspec_move_char_to_num.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b41e03d0872e5bafd7466dbe3db057b897a7cfa7b5d4016d24d055ee55c28071",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test193_fixed_cspec_move_num_to_char.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "9d608399ccb3e33c1c4d4e24b3a207f898b5a359071897f9bf0fc2c071ad50e3",
    "verdict": "accept",
-   "verified": "2026-10-13"
+   "verified": "2026-12-07"
   },
   "test194_fixed_cspec_err_move_float.rpgle": {
    "codes": [
@@ -1410,35 +1410,35 @@
    "rpgc": "reject",
    "sha256": "36ad26f3c1cf4470af79a3e3640fd2221f1da7a804e2bf6e430b259b765b9881",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test195_fixed_cspec_err_move_declit.rpgle": {
    "codes": [],
    "rpgc": "reject",
    "sha256": "66830b57074811f28f4a2735aa3e8db7a0cd05a4c9d9d77dafef5086cb4aee78",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test196_fixed_cspec_move_data_exc.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "9bf10743854ad800eb89aeddf69445fa0ffbded5ecada8dc14c41fda8ccfa8c3",
    "verdict": "accept",
-   "verified": "2026-10-13"
+   "verified": "2026-12-07"
   },
   "test197_fixed_cspec_plist.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "c4ae0cb004e9246b1e593ec11c8dcd9ee2852e5706c6646248f6fd0d4b1ac63a",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test198_fixed_cspec_parm_f1f2.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "3d6b0218cae5898a14d21c14ab5e0611f03e33226bacf251b55517b3d6a5c017",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test199_fixed_cspec_err_entry_nomain.rpgle": {
    "codes": [
@@ -1464,14 +1464,14 @@
    "rpgc": "reject",
    "sha256": "d02cb0ea24f191941a57ed5c9eee9fc219a04281f27eb7e7eba6119ebfc0cdf6",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test19_math_bifs.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d9df54d6e38e543da85caa31022b2132d1e6eaf4dda57fd5e7257181004e2361",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test200_fixed_cspec_err_plist_undef.rpgle": {
    "codes": [
@@ -1497,7 +1497,7 @@
    "rpgc": "reject",
    "sha256": "4a8ee859dff4ede5fe6695dfebf7cdf2bfbaf4a54b0bc1699b4a1687d026bd58",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test201_fixed_cspec_err_plist_dup.rpgle": {
    "codes": [
@@ -1516,7 +1516,7 @@
    "rpgc": "reject",
    "sha256": "d9e8fd0568a7c693d08b35b4ddc536b5307cde65a135c52b92f6ccdc859dfc6c",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test202_fixed_cspec_err_parm_literal.rpgle": {
    "codes": [
@@ -1535,21 +1535,21 @@
    "rpgc": "reject",
    "sha256": "04d21ba19bd64bd3c97f6e412e8e8a9e3d4a456063738af0c622506ee2852a68",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test204_fixed_cspec_entry_caller.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "5b11f9ffe91f9b37a414b644d8653a02cec5982330bcc81275cac2c5bf586f1b",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test205_fixed_cspec_entry_f2.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "550c39044f5a0b569015e0eb769ee26b94dd0a0ffb4a12a048951e6113c74f98",
    "verdict": "accept",
-   "verified": "2026-10-21"
+   "verified": "2026-12-07"
   },
   "test206_fixed_cspec_err_entry_undecl.rpgle": {
    "codes": [
@@ -1568,7 +1568,7 @@
    "rpgc": "reject",
    "sha256": "586372cd24dea87785cc3bebc1976f054965e2d0d8414d0442a023c1d23b2fee",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test207_fixed_cspec_err_call_entry.rpgle": {
    "codes": [
@@ -1587,56 +1587,56 @@
    "rpgc": "reject",
    "sha256": "a3e586b6d884d76da3a71548e03981608a82dd02f1a6cbe11e6a30a0a478275d",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test208_fixed_cspec_move_date.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "53c93da9d94c9282879178f54e7dcf9ca6250d6c0f1503ced4037c186c266508",
    "verdict": "accept",
-   "verified": "2026-10-13"
+   "verified": "2026-12-07"
   },
   "test209_fixed_cspec_move_dt_nosep.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "97a208a281a9b3d7180004c51128295f6a6b5f9013aab559ea2c43a136b83286",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test20_memory_bifs.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "ce873e966ff68ad6abfab2172245bb3df3a8e8a42de9d30ea1b7d89e23701279",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test210_fixed_cspec_move_timestamp.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "f870041c376ef99e9336ffba6e6cb5f422ba0f80ce58a774ae0658aaf16e630d",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test211_fixed_cspec_move_dt_align.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7d3312cf39f9ddd0b48161a99f52d98ba89ae8b30f805a12fbb108ee3f0aad1a",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test212_fixed_cspec_move_dt_err.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "462adcffa4bc24795ceeeede74946629a6ae554c364bc43dd9fc3a8355030e3e",
    "verdict": "accept",
-   "verified": "2026-10-13"
+   "verified": "2026-12-07"
   },
   "test213_fixed_cspec_err_move_jobrun.rpgle": {
    "codes": [],
    "rpgc": "reject",
    "sha256": "19fde2022bc67f52f98bcb9a547bedd01f4175a3fd898e54d903ba873d364368",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test214_fixed_cspec_err_move_usa_num.rpgle": {
    "codes": [
@@ -1655,7 +1655,7 @@
    "rpgc": "reject",
    "sha256": "67491bf13b7788f380abdb758e1feea70451f02378cdc3b5dbad07efa0eb118b",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test215_prog_ar_aging.rpgle": {
    "codes": [
@@ -1664,7 +1664,7 @@
    "rpgc": "accept",
    "sha256": "81f2a1163c7455342f7412188b06ae81dc08a6833cf9811d87a2021dd99e84ab",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test216_prog_gl_post.rpgle": {
    "codes": [
@@ -1673,21 +1673,21 @@
    "rpgc": "accept",
    "sha256": "fc46c8e37ae25139908e84dbc3b3eb18221cb3a53887e6ed7027317ebef2af1c",
    "verdict": "accept",
-   "verified": "2026-10-21"
+   "verified": "2026-12-07"
   },
   "test217_prog_inv_reorder.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "f127a4bbf6e7699f9ab0bda0599fa510a8e14fd7154d892885615395b9a4b778",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test218_prog_payroll.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d1b6bf7dd2935fd7bf17d6a485c8eeeff82c7d4732c041b06a5afa80ef58885e",
    "verdict": "accept",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test219_prog_order_release.sqlrpgle": {
    "codes": [
@@ -1724,112 +1724,112 @@
    "rpgc": "accept",
    "sha256": "69a19f6f03585982162f2206b3b9e08d447935e6a38d3110fe8b36a3b0cf902b",
    "verdict": "reject",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test21_parms.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "fa8a0f4f9091aa62c027afa54ff8695ddadcbb5e7bc660420690ee4194a95673",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test220_overlay_alias.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "6ca9e6950f0057c4a83c83c4cdf731296d04d04f0fb23eff5f2ce29da0f1a108",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test221_ospec_decimals.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "6d5dffb8848080b2752f1a616cc97f78fe2c9b141370569143db8c1fcfdaa388",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test222_half_adjust.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "5820a237cb6459987012201ae88de4d94251afa62c4055af817010a98bee4526",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test223_editc_decimals.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "493b657b249a7298915294e1bae73a8292da679cbbaf7700bcf1bbfb46572eb2",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test224_fixed_dspec_inz.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "0d306d73030cea17cd95554115530a14b2dcd6efd3ba9b81dd529a5032c399c4",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test225_decimal_division.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "671f7cd68a77185b42771bb7eb8f8a46937fd2fd8d9793e8dd5ad4430a64917e",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test226_subfield_inz.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "fd7539b8f90892d11ddbb4abf50e30afd2c9bd6a58d5397de7ed6226bed709cb",
    "verdict": "accept",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test227_proc_globals.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "70d2b9e22731ea15a3347b815840a8a951bdb8d1ef02ab75b8229a2bb9de2791",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test228_exsr_order.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "de6d78bdf7f84ba40bc4c19da234fff3ac400cfc8623d2b103efe7d0c97ef351",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test229_char_compare.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "e800db609f23a244697db4e5cb1787b03ab26a2c2d2a0c121a8c50138b53cc8a",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test22_status_error.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "63c33729ddba93614457553830b62c67e8846ab11e90fe25aea5d11de0560d26",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test230_ds_subfield_attrs.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7569984024de0aadba073806675123fe2d0f9181718ae633c47089c84c7dcf97",
    "verdict": "accept",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test231_assign_fit.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "1a51204ac5e40ff56a985a1de23492299c228ce6cabce1e1271c6a5d0db6fd0a",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test232_fixed_conditionals.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7e9a58f1610541ecb80342f0fa6b83fc6005bff27d0d55086352806e9e4a07af",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test233_err_stray_endif.rpgle": {
    "codes": [
@@ -1848,7 +1848,7 @@
    "rpgc": "reject",
    "sha256": "35a4d30f787100cb42bc76146078fd284b219767941ab2db1623c78d75fa7215",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test234_err_copy_open_if.rpgle": {
    "codes": [
@@ -1868,28 +1868,28 @@
    "rpgc": "reject",
    "sha256": "b8652c5c335d6d12de1445c544a8974e630ceb2fefdffaa8d27f745bf43b9b59",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test235_copy_eof.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d91638d834c7b246fcfd15f7924215f87febf0e0e3f45f112cbdd56cbc6025a4",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test236_assign_fit_paths.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "c9eaaeaf00500881e490d8be1e665ac9a8a943d240a38a61d5d0e5d203a4c9c6",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test237_sql_into_fit.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "68d2ce6e27b52111783a9d087e14b57171239d2fcaddae036e86f3405d61add7",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test238_rla_field_fit.rpgle": {
    "codes": [
@@ -1908,28 +1908,28 @@
    "rpgc": "accept",
    "sha256": "b3e558f2988d0ece6927112f1ce1a3630df5bf5505068e9b1171f5b5435d29fd",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test239_numeric_overflow.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "85fea203811af7c372a69bdc75eed79fbd3cf0cc3fa11488f07809ad24e86415",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test23_reset_clear.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "c4933a35d11656ffd9ba6857a4b7b7df7901b294077f0a40577015900dd18318",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test240_fixed_arith_trunc.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "279c9aa99433fcbf49450236dd4f28d78d424fac215f0836f217a326fab6ff77",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test241_err_eval_t.rpgle": {
    "codes": [
@@ -1948,42 +1948,42 @@
    "rpgc": "reject",
    "sha256": "bdd0b25465777ab248ab3783745716ebe1694bc1cacf3117bfb608f955dc547d",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test242_hex_nul.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "4b8ded7659f2e4c8c1f5f55ac7493ce2961bcefda27463877d74d7a752cb3ae9",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test243_array_init.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "2b15058d78c907a1020ba77ef2129f349c8c6c26cf6f3322fad2d9e52ccd6b3f",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test244_pi_star_n.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "e7bc9b2705883b71a63ed85929e73b8318dde4d1de5b89f25df4461c07635408",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test245_bare_call.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "291c51c23c0e984856da21e7e3c17a273b2c8c0a532f8e3054aba6967898dd44",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test246_const_params.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "1923c6012b3a5c0bcb62396082d5e1a45437e6a29e13cc0fc568ec65426bf003",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test247_err_const_assign.rpgle": {
    "codes": [
@@ -2002,63 +2002,63 @@
    "rpgc": "reject",
    "sha256": "adef7ff44111f0d75d11e3044873ce73fc25530e14d0f922b7b1e0ad5faed2bb",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test248_proc_no_pi.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "1cf7537d122a8b0cdfbe8cca516bb9df0543c135054a567560f01f4dbed9ddee",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test249_ds_subfield_types.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "44c86ccd6bd7b6260cca89735cfaae1694923108dbc305ecff8628127b227a63",
    "verdict": "accept",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test24_max_min.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "375db5d58ebb471adbf702aeabd3ae2fd74d9c99b6a9915449cee5a1cecdae6c",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test250_dcl_s_keywords.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "ddf86b69188859f65971d950d81ad6d4a04dccbe9cbcde0dc004a66afe229e37",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test251_ds_template.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7b90144264613994066afc6c2ad6d40a04f7daa2022867e63ea6205b6c20b235",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test252_nested_target.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "23c643605fd12d5a2a7fbe48f8add07b6cebf69b998ad5397882fb04bf7de87c",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test253_unqualified_subfields.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "078dab2c8fd6388395b2321d06abbb713635c10348718e681df0b9efd8742e27",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test254_fixed_unqualified_ds.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "e0408f7f4194ce02534db3d37f22059885cd7e295216685a1b1438faf51a4bfd",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test255_err_div_zero_literal.rpgle": {
    "codes": [
@@ -2077,7 +2077,7 @@
    "rpgc": "reject",
    "sha256": "61c0a93867c7e915f3609f5fbb89318134aaf7a3b5d73523295a95f55494b255",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test256_err_inz_too_long.rpgle": {
    "codes": [
@@ -2096,7 +2096,7 @@
    "rpgc": "reject",
    "sha256": "1dac3a4ab0f3a5fbf07ba10726f480ba74045911f01f8b940f90f101552308ce",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test257_err_unqualified_dot.rpgle": {
    "codes": [
@@ -2122,7 +2122,7 @@
    "rpgc": "reject",
    "sha256": "e2ca63333014daac703d157ebdf9815cb3de6d3e0740e71be79dd3e70a5c06cb",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test258_err_not_numeric.rpgle": {
    "codes": [
@@ -2141,21 +2141,21 @@
    "rpgc": "reject",
    "sha256": "3de5e5924ce404656ac53f78ea2f3ad7cace208318cbd200dfdcdb49cc31aecd",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test259_not_precedence.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "e9d02657ff6a11ae0f1771c5afdec3a86ec51e5038437f72d38f7b991e3b5211",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test25_dclf.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "122fb2af5af780f03218b975700f7323bcdfde97aa17a8bbdb84b9637646c5c4",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test260_err_decl_after_calc.rpgle": {
    "codes": [
@@ -2188,7 +2188,7 @@
    "rpgc": "reject",
    "sha256": "77bb47acafcd2129adc85026a94a6ff2c247094bd6566990a7eebc9155a9189b",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test261_err_decl_after_calc_proc.rpgle": {
    "codes": [
@@ -2221,7 +2221,7 @@
    "rpgc": "reject",
    "sha256": "8e6a8e8dcc3f6bd86bb5c83b5635e5f0106bd84a20f2388cdd31f26f02b895b0",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test262_err_dsply_unparen.rpgle": {
    "codes": [
@@ -2240,7 +2240,7 @@
    "rpgc": "reject",
    "sha256": "706a70c9927ffdbd2cedc11114b59269bb24e401f04a3840185793e4e9370ab0",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test263_err_dsply_too_long.rpgle": {
    "codes": [
@@ -2259,7 +2259,7 @@
    "rpgc": "reject",
    "sha256": "d4b202001227d4e17e291dec5604e1db0af9125d8037aab02ed539cb04e306e3",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test264_err_pi_no_name.rpgle": {
    "codes": [
@@ -2306,7 +2306,7 @@
    "rpgc": "reject",
    "sha256": "2c5201fcd5d554b8781503e3b7cb8e77fdc43ade22de0c645af50fb345a1f27d",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test265_err_pi_wrong_name.rpgle": {
    "codes": [
@@ -2325,7 +2325,7 @@
    "rpgc": "reject",
    "sha256": "ee1a241486cea9af0370657a1292bfd2a9d2ed7a3836e97680f9a36c3963a03f",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test266_err_calc_after_subroutine.rpgle": {
    "codes": [
@@ -2356,35 +2356,35 @@
    "rpgc": "reject",
    "sha256": "f3deb70b114430e0cf3662260c8b7b14c67d2d9e8b0f3d60f01b0436b69c0e9b",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test267_compound_assign.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "0913ca23fda4912e7e14742de4c2ab4c5e40eadd268997f0d9221484d9937a8d",
    "verdict": "accept",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test268_inlr_indicator.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "1bdf3795c36552aa573b648e7a0ff35610283f399ccb79cafe27d9dbbb60bf15",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test269_fixed_inlr.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b8107cd1d5e4cd52bbd2659f253e5a0499960717869584c104f1da9f44d43570",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test26_pointers.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "55bf583c884f7386079c773172eeb20ce75f70be11d2ee98f337c9e9f5b2f60d",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test270_err_enum_no_value.rpgle": {
    "codes": [
@@ -2410,7 +2410,7 @@
    "rpgc": "reject",
    "sha256": "578cfff25fe2e9d53e2c188121181aa8f186dc0a95b28807a8e757bfb93a98fd",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test271_err_overload_end_pr.rpgle": {
    "codes": [
@@ -2429,7 +2429,7 @@
    "rpgc": "reject",
    "sha256": "dab7afc68545a2c0ff9bfd75bc1ce8875bd0b18ff0c0d967918576ba78b02e93",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test272_err_overload_return.rpgle": {
    "codes": [
@@ -2448,7 +2448,7 @@
    "rpgc": "reject",
    "sha256": "1fbd09f65d7ba24de5392ff47ac4d6189e76f28ff927ae6f7488f00dc0f51f6d",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test273_err_overload_ambiguous.rpgle": {
    "codes": [
@@ -2467,7 +2467,7 @@
    "rpgc": "reject",
    "sha256": "06a99c8846eb0a3d812d3c0526dba550481a68474edbb9066af321d3722e1e3a",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test274_err_overload_no_match.rpgle": {
    "codes": [
@@ -2486,7 +2486,7 @@
    "rpgc": "reject",
    "sha256": "bdc4919f8f1608b77baaab9c267e1c1bc4bda5aeccaf39461fe74e26c6e6e0d5",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test275_err_data_into_no_parser.rpgle": {
    "codes": [
@@ -2505,7 +2505,7 @@
    "rpgc": "reject",
    "sha256": "1f340cb74d30ecdd69761df232801ecc87619604956e89d8581bcafffd425440",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test276_err_data_gen_no_gen.rpgle": {
    "codes": [
@@ -2531,7 +2531,7 @@
    "rpgc": "reject",
    "sha256": "9ac828ef56fb6ce08a6952b9a0f0d8fa68e2d1ba9153146421fa653839fc36ca",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test277_err_snd_msg_type.rpgle": {
    "codes": [
@@ -2564,7 +2564,7 @@
    "rpgc": "reject",
    "sha256": "ff1b90ff4fa8360ae2dc5d215c91c217d45773506be6591573d0931071ffd65b",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test278_err_eval_extender.rpgle": {
    "codes": [
@@ -2583,7 +2583,7 @@
    "rpgc": "reject",
    "sha256": "594517edb7a16be9d031639e9411fd58478d88a890c312f3b26c38a20efb558b",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test279_err_evalr_extender.rpgle": {
    "codes": [
@@ -2602,14 +2602,14 @@
    "rpgc": "reject",
    "sha256": "bb0d90a009789122abf54d5dd3ff9c537d15bebfb24ca9d166653ee1e77cd14d",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test27_arrays.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "9bf92eae44ecc782097f600df8bf6daf24f49793292fc433ca5fcbbad9aeb30e",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test280_err_lookup_unsequenced.rpgle": {
    "codes": [
@@ -2628,7 +2628,7 @@
    "rpgc": "reject",
    "sha256": "22ceac27a862ab17220d51dbba14b6e0331ebc8bc0e3422edf04c56f1a6cc89c",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test281_err_tlookup_not_table.rpgle": {
    "codes": [
@@ -2654,21 +2654,21 @@
    "rpgc": "reject",
    "sha256": "48bbb955e272b59623629652161a321f5181816bc6656456b17bb47b4efd5f70",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test282_ctdata.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "f51dc55c1b9eb1d481db91cd705efeae5529c596b72638d1e7a1819cfccc5e97",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test283_fixed_ctdata.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "164ee9bf621a357589da2ea11365d4ce6093467b7429db85523011aa2f98ee39",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test284_err_elem_over_max.rpgle": {
    "codes": [
@@ -2687,7 +2687,7 @@
    "rpgc": "reject",
    "sha256": "ef19067fab2eb9a9fa760f046ff8aea3ad9787c86dacb7f255986e07d4bae9da",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test285_err_user_expression.rpgle": {
    "codes": [
@@ -2706,7 +2706,7 @@
    "rpgc": "reject",
    "sha256": "b0af0a9f9cb612b861fd6611bce926057ffd25e8ee831a2958a0e6c3d504e91b",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test286_err_assign_type.rpgle": {
    "codes": [
@@ -2725,7 +2725,7 @@
    "rpgc": "reject",
    "sha256": "8cc8061e4345cf00222a8903d5412ba83a540c04b00a6a07df1c2a3646f28be0",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test287_err_unlock_lda.rpgle": {
    "codes": [
@@ -2744,7 +2744,7 @@
    "rpgc": "reject",
    "sha256": "62ae570f3227421cc1cbf0e5d8f142566e35eedd3107451d8288ccce8ffcf481",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test288_err_dtaara_name_length.rpgle": {
    "codes": [
@@ -2770,7 +2770,7 @@
    "rpgc": "reject",
    "sha256": "7947a3191d4402fa9ecf404d00610fe79baa6644e97efc5eb8e9914d9c5c0953",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test289_err_test_no_e.rpgle": {
    "codes": [
@@ -2789,14 +2789,14 @@
    "rpgc": "reject",
    "sha256": "664e335551c0aec5495708262f861fa2b888bf1c80bb7b04d6c57c58075beab6",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test28_conditional.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b04766e1d48767826d2c6f17c4469bd0a5ebbee5c2de9562e0dcee6aeb09f840",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test290_err_test_d_on_date.rpgle": {
    "codes": [
@@ -2815,7 +2815,7 @@
    "rpgc": "reject",
    "sha256": "722f8da8a959bb31190df6a555be1c42fccc3e892fd45f6f0652995669057ff7",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test291_err_two_statements_line.rpgle": {
    "codes": [
@@ -2834,7 +2834,7 @@
    "rpgc": "reject",
    "sha256": "a86bb989b9d102ef0628131f3c084ec3d9aff8981b3025a6cc92def7b06377b6",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test292_err_write_program_described.rpgle": {
    "codes": [
@@ -2853,7 +2853,7 @@
    "rpgc": "reject",
    "sha256": "d3627b8b40284cc7e859eb29f507727712a9724e2337a19c75bc23750a220f1d",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test293_err_ospec_no_type.rpgle": {
    "codes": [
@@ -2879,7 +2879,7 @@
    "rpgc": "reject",
    "sha256": "7692c08224c9add80d25b5493e26957c2f0189f2344ab464bf7a8834dd78b2ed",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test294_err_spec_order.rpgle": {
    "codes": [
@@ -2899,7 +2899,7 @@
    "rpgc": "reject",
    "sha256": "b29d3bb5d2d9206a90142fb41da1ff41b4eb0ca1c62e8a1cb048d6411aff97bc",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test295_err_fspec_designation.rpgle": {
    "codes": [
@@ -2918,7 +2918,7 @@
    "rpgc": "reject",
    "sha256": "3b6990f37525c5385b6d753144f4fb99995802c3fe0700f1832b62b921ba6813",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test296_err_move_date_too_small.rpgle": {
    "codes": [
@@ -2937,7 +2937,7 @@
    "rpgc": "reject",
    "sha256": "cb5314a31200ae7291ab459d860c79b4ef6cfc0eb20ee1baa4996a0d1af702fe",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test297_err_like_qualified_sibling.rpgle": {
    "codes": [
@@ -2975,7 +2975,7 @@
    "rpgc": "reject",
    "sha256": "e7bb79336b0361a79ce8cfe6e82f9609241756ce6cd1404f3bc7612d7ed3e4d3",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test298_err_fixed_pos.rpgle": {
    "codes": [
@@ -2994,7 +2994,7 @@
    "rpgc": "reject",
    "sha256": "53f990ed2133a3e464d5b78a91b8b125e3071bcdcbd48963e866629429765a68",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test299_err_cab_no_factors.rpgle": {
    "codes": [
@@ -3020,14 +3020,14 @@
    "rpgc": "reject",
    "sha256": "e35ea7c23a1df50076fdc1ab26d22c7e148eca4c1d2ecedf0cbabab573c71a1e",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test29_dclsubf_parm.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "c0d8d8f5e1013c5314eb562b5ac7eccb25a2552369659c4c9d3287f501fa86c2",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test300_err_copy_not_free.rpgle": {
    "codes": [
@@ -3057,7 +3057,7 @@
    "rpgc": "reject",
    "sha256": "815e199756494192febdd5e9219437b8621cda29cecc9827606e2b30dffe7799",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test301_err_name_continuation.rpgle": {
    "codes": [
@@ -3105,21 +3105,21 @@
    "rpgc": "reject",
    "sha256": "562e6264e0a96abaad9b6afc4d3aeb52643d2a6fae23e01df8ff9d36735788ef",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test302_ds_blank_inz.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "8e9fe65f4295ecfbf98212262235350a4087cc90275afa6706fdeaab060120f7",
    "verdict": "accept",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test303_edit_codes.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "375dae4156ef34ee3c3dec8573b619d563e4246e7609b992218a7274cb05064f",
    "verdict": "accept",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test304_err_editc_variable.rpgle": {
    "codes": [
@@ -3138,21 +3138,21 @@
    "rpgc": "reject",
    "sha256": "f0212a12e3b9f576497b0793536c0abc6e088f1047afd2d46137d4c7b0222c50",
    "verdict": "reject",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test305_on_error_codes.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "c7597b3d2b6e095914e19e6ba17c5476aee4989739dbebf18697e419a1064d49",
    "verdict": "accept",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test306_keyword_names.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "5c8bb5c16d9265d78726f5cd0edfd4f5c918ec8f03a7d5314468c7aa3f181003",
    "verdict": "accept",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test307_err_opcode_name_assign.rpgle": {
    "codes": [
@@ -3178,7 +3178,7 @@
    "rpgc": "reject",
    "sha256": "b1bc2c217abf155b5ef74cd7975199eed4c9cbeff765ece5798a337bfc7637a5",
    "verdict": "reject",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test308_err_opcode_subfield.rpgle": {
    "codes": [
@@ -3218,7 +3218,7 @@
    "rpgc": "reject",
    "sha256": "93636d6a561c6f4ca887499e966ccf59417697ee6e1f6d26c2266872fdf559a7",
    "verdict": "reject",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test309_err_not_name.rpgle": {
    "codes": [
@@ -3237,119 +3237,119 @@
    "rpgc": "reject",
    "sha256": "e6e9dfaf5bb5072a4ed51713805c2b9648d8a5a2d7d153b6538152d41db74ea4",
    "verdict": "reject",
-   "verified": "2026-09-26"
+   "verified": "2026-12-07"
   },
   "test30_like.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "612d5f93d921210592e53659e1ae9e5cbf5db1caad8538c35d1549be6c2ddec1",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test310_pssr_proc.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "ec4db5a5323b9b72efa543b11bc8f98b7ac8c4c989d82e961fc2f29a90ca36f3",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test311_subst_range.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b226789ac67aa0d16b5a7e5c89ec083cf08744e24488ff8ca0497bf33f71e4ee",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test312_snd_msg_escape.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7c3e5a8eeccf07f9dc85cddd1e9855d4d4d1f659096725377e58e27f83a1056a",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test313_dump_debug.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b2e5d6b034d3bbd6b3d6c7c79c570bc8b0df8e84016e81d67aa9910bd9a5812d",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test314_dump_always.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "2a74f75668308ae6cb93221dedae5efee3eed6cdad812c84cb8060923cfb585a",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test315_ds_position_overlap.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b80d0fdcaff53addd3bcf9973de0477d309989abfb455ca411d33b87f580bbb4",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test316_test_subfield.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "2d260aad79b62ad12fec6989a7cd9c497b7bfa64a9f57faa8cabadd61d6df1fb",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test317_numeric_bif_char.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "f69287dc5f9c985aeb93d1b2385a68f3d6c29ae68ee8a0940372f64f3a974680",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test318_fixed_inz_sys.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "ed7c2388bb469016675c328e806784ea46cb48c1cfd61072339700f7207c7936",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test319_begsr_in_proc.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "9ca563d85522c154fd07fda96205365c4c3d2819ebcd784816a238844eeea557",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test31_lookup_sorta.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "31f06f993dbc233f2761378f3d6694c65b34086f517bf9bcbb3879b0222cfa29",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test320_ds_as_char.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b98a9b036193a7920d05be41c56251ed3f45b68c2d0bd3e017a2c9bfa3004244",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test321_ds_unnamed.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "f0f744d263f0cd8c1b89c1d29d52f965c614bbdbe7f0914c3c30aec87e7aa438",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test322_fixed_ds_unnamed.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "1c00cbee008f0bf5fe84b9e3fbdfc3ad0715c2cae46effb8324e1a9d7c7cdc4b",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test323_likeds_overlay.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "504ccc16385c20387021096d4860f253aa4ce53e7b56061f95cc4a140060d2cd",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test324_err_proto_mismatch.rpgle": {
    "codes": [
@@ -3368,7 +3368,7 @@
    "rpgc": "reject",
    "sha256": "f07f071f3427ced4d2e8c64680ad1c1201bdc5b22fac8b8c7038eefe56ab0ff0",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test325_err_const_likeds.rpgle": {
    "codes": [
@@ -3387,7 +3387,7 @@
    "rpgc": "reject",
    "sha256": "19d8e4b03be9fdb86ec74ec4b1fa9394707db2daac6cd02ff5c61ad3123162d0",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test326_err_byref_size.rpgle": {
    "codes": [
@@ -3406,49 +3406,49 @@
    "rpgc": "reject",
    "sha256": "ced426e72f4c885a52301896b2cbf9d97741e988066e7708e6ee8bc4fe6e6f77",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test327_exec_sql_newline.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "76304990b2543e175c27dda73efbb6b531e1c65496b983731b4d2eaa653150dd",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test328_sql_subfield_hostvar.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "0862756892446450c18cbcd57e5ffd8ce9cd65d83adfee7efdfe01a8093b33b4",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test329_sql_commit_rollback.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "59a632edc560213216cd174364b86629b2ad1dd5bb9501d353202d41bee1cf5d",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test32_editc_editw.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "e17539897306e1f9d011c2aa0bbf094fa1abae6d3f1a8b40a090a54aa897f763",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test330_sql_commit_none.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "686cd78c96881edbb5394dca967f55c94f6e083b79df61dce068480c98073dba",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test331_sql_null_no_indicator.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "e7e4b47d4784ed47ae114e2456274ec5eb9ea9cee33fd6b3e4e07ee9def3bc03",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test332_extfile_usropn.rpgle": {
    "codes": [
@@ -3467,14 +3467,14 @@
    "rpgc": "accept",
    "sha256": "33062229a2b8f48ccfb867fdadb59b0a6faaed64879da73a337c08649a7c9754",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test333_rla_usropn.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "1c5170477d909b4d95b1583e787b15e2d38156a61bc6c7b689d9aba6dfc1e90e",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test334_free_dclf_disk_len.rpgle": {
    "codes": [
@@ -3499,112 +3499,112 @@
    "rpgc": "accept",
    "sha256": "d0a207151ce869597664dd1c149ce1553c7896841d456ac45291bf0ef1a5f4f3",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test335_sql_message_text.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "8baa1bda58f8c72b6a598d42ac744761cf50d74dd4b5fa9f51e318476567b86f",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test336_exit_status.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d745382526aa461461ac78ad7fb72ebfc0e85a78f0164658bce42a3455001ac0",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test337_exit_status_set.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b36b27f83f97f96bf1930ee3a02acf27b80583198e3db7c8d87e0c32adb6bf03",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test338_extpgm_types.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "af20de42042f048cf1becb50f88b060180686a6c1d63b55e310ee8dfa3dd908e",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test339_call_errors.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "0c6ef2fb759e8541e1461e499e7bba1cc78c88a61bdaf3029f4c549a026b1f44",
    "verdict": "accept",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test33_replace.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "f877fa3930a5dfc560847ce49c59e27b8c69c37bcb6c55155707f1bc25bf2ae6",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test340_call_c_program.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "56732642c092a41e1bff65d95c636b00a5f3a80334f255fade66bce47a6a9bb1",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test341_int_sizes.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "4a235b7d9869e14a867129982bd84c9187f9e553b4e4d3c8a02463273ac5b043",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test342_sql_bigint.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "a35093cb32fe0ac47ade62db6cf811aadbbdf225cd78e2d64c9bf291caee00a4",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test343_fixed_int20.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "e2d2b640a5b98982b7ae06dfdf30472ba64c8dd794496aaa8a9d0d5f30eff00c",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test344_ind_inz.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "e93de3f1fabd45a258cd94f8869cd28d9cd99808c5041a2befb9f6f629888c01",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test345_fixed_ind_inz.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "28b343bc8fcb455af49af4b3355d2fcbfd930ecdafe50d1ff9117541d316a53f",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test346_timestamp_duration.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "5829a2bbf64bfe9ada75bd7519e7a172d9137c42b519167b955fe6be6232b9b1",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test347_ind_as_char.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "4641b3e41d42e00a19a7e7fe87ebc555259928ef9577f79e75313d58a85d068e",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test348_date_month_end.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "35297941f0d376088de45b02a42bcc5814eca87052e12de08b306ea9e1ff955e",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test349_err_exec_sql_split.sqlrpgle": {
    "codes": [
@@ -3636,14 +3636,14 @@
    "rpgc": "reject",
    "sha256": "b40fc6d3caddb73643c8b9ce878e976dbf13814bc5c9f4175c98d672de8d4153",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test34_check.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "413835c0968f4fa00934ec5ec906cb6d162fcc2fadd72a5492e948dfab6f7707",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test350_block_comments.rpgle": {
    "codes": [
@@ -3695,7 +3695,7 @@
    "rpgc": "accept",
    "sha256": "eae3d75deb61dd9159ad3a2ef41bd29abfc60e91bd86769b7d5cd77df1ac3440",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test351_fixed_block_comments.rpgle": {
    "codes": [
@@ -3744,7 +3744,7 @@
    "rpgc": "accept",
    "sha256": "686064fca7384e89b823ccb85de5030f3028a1d7de898b916ea171a22c8dc6a4",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test352_err_block_comment_open.rpgle": {
    "codes": [
@@ -3763,7 +3763,7 @@
    "rpgc": "reject",
    "sha256": "3c269419f8cdc1ee59711f7ef07aa6f59b2962583b8ca44d61c9f10e76ff8a65",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test353_err_fkey_no_workstn.rpgle": {
    "codes": [
@@ -3789,7 +3789,7 @@
    "rpgc": "reject",
    "sha256": "7a4c694e2bd9de5911eb028683638e8c90aa67e57033afeccd2a72e33fd20541",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test354_dcl_s_names.rpgle": {
    "codes": [
@@ -3834,7 +3834,7 @@
    "rpgc": "accept",
    "sha256": "e715b613ced0eabe8f5c3cee7c1325018efd488d486570c99ef4335523c35ef2",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test355_fstring.rpgle": {
    "codes": [
@@ -3879,7 +3879,7 @@
    "rpgc": "accept",
    "sha256": "52b68fdb3ad811a995eb63f21a5ec13da50b5e64fa467cae728d9802d0968a6d",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test356_err_fstring_open.rpgle": {
    "codes": [
@@ -3905,7 +3905,7 @@
    "rpgc": "reject",
    "sha256": "94180c5616906f571a76ac812a2dde941cfb77ffef22ee914860aae4a2f0fa34",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test357_err_fstring_empty.rpgle": {
    "codes": [
@@ -3931,7 +3931,7 @@
    "rpgc": "reject",
    "sha256": "8260b3329e7de12915938ebced031effb58a0e76ab7b1066baa4510ce99bf31b",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test358_nested_proc.rpgle": {
    "codes": [
@@ -3977,7 +3977,7 @@
    "rpgc": "accept",
    "sha256": "09a9f7c7869eb0722d4d7d019c5807af622a6a865a5c51a9f50b923435dc2659",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test359_err_nested_proc_scope.rpgle": {
    "codes": [
@@ -4003,14 +4003,14 @@
    "rpgc": "reject",
    "sha256": "08d033d48f3ea35b7dc05ba69cebf57a83c9b08facab81bbc762f9cd8fe0fdc4",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test35_evalcorr.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7d0f54e468aaad79ec11d44e455c44c1533d181da1c48a287c46e2efdfc36e43",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test360_not_in.rpgle": {
    "codes": [
@@ -4054,14 +4054,14 @@
    "rpgc": "accept",
    "sha256": "cb0790c865c496be4af55043413d621c0486e6b63e6d35b99d8558fadedc945c",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test361_in_array.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d11c4b069f70566c6daa90a81b9a20185dbc29a9704354b2d067ac81e9dadd10",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test362_regex.rpgle": {
    "codes": [
@@ -4108,7 +4108,7 @@
    "rpgc": "accept",
    "sha256": "6124376ce3f2923049a20e0017ba2eb68a9d71149baa67af2fc3de9ebced27f7",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test363_err_regex_literal.rpgle": {
    "codes": [
@@ -4141,7 +4141,7 @@
    "rpgc": "reject",
    "sha256": "0de3b67fb2570a7952633343c518ced2b5abef1e99f3deb79473234d0048a323",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test364_subst_nolenchk.rpgle": {
    "codes": [
@@ -4161,7 +4161,7 @@
    "rpgc": "accept",
    "sha256": "0897ed589d86d18b8dfa513202e00f18ab5f876d729b44fceb137e0fe38b97f9",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test365_fixed_subst_nolenchk.rpgle": {
    "codes": [
@@ -4187,7 +4187,7 @@
    "rpgc": "accept",
    "sha256": "ae5c17f8605fbc69202e8d48a568de14d1dbdeaf7d30286dd22b99e76295da73",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test366_char_nozero.rpgle": {
    "codes": [
@@ -4231,7 +4231,7 @@
    "rpgc": "accept",
    "sha256": "7c2e3841618e80aa3b9938d785a7d6fcac4aea3e5d540bc32c47853d88c4ae12",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test367_err_char_nozero_expr.rpgle": {
    "codes": [
@@ -4257,14 +4257,14 @@
    "rpgc": "reject",
    "sha256": "3cd8f5f71c9483602184bfb949a285b7bb2cca13b81d6406f6260cc08f6b3573",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test368_elseif_directive.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "30f70f9e4d1df1513553959d2f326bd44d88251b90c3f712013c78b3e2a0e995",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test369_if_directive_and_or.rpgle": {
    "codes": [
@@ -4308,14 +4308,14 @@
    "rpgc": "accept",
    "sha256": "91069b812588c87d459b077c1ea5bd0d5e9f6a6d68c3011506c414a34c56be64",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test36_ds_params.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "69bb27ee43ad6fe00f229eb385a63512f048b83dff5ec3ed21d7fad9d0bd324f",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test370_fixed_if_and_or.rpgle": {
    "codes": [
@@ -4340,7 +4340,7 @@
    "rpgc": "accept",
    "sha256": "9d9ada7e2e5e4bc28a71c0c422fc52b17cea4023df24021dba9c0f97026dc720",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test371_err_if_directive.rpgle": {
    "codes": [
@@ -4359,7 +4359,7 @@
    "rpgc": "reject",
    "sha256": "9250f747e44bebae478ff4a421cb848ef2cf153ff95ab5e8acb406806cc5b50a",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test372_true_false.rpgle": {
    "codes": [
@@ -4409,7 +4409,7 @@
    "rpgc": "accept",
    "sha256": "c44a255885e9c154607b547862b1c2bde6cd00acf1976b1b2e3579b602b2d1a1",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test373_fixed_true_false.rpgle": {
    "codes": [
@@ -4456,14 +4456,14 @@
    "rpgc": "accept",
    "sha256": "1a10a39be2016089053fdbff9b34f762ec499d57f8e24d3e6f2edd123af124d1",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test374_proc_return_ind.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "5b1ba7f09fbcd921f2805451296e230551a39f88973447d8a83c2551713d4a54",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test375_err_dup_dcl_s.rpgle": {
    "codes": [
@@ -4482,7 +4482,7 @@
    "rpgc": "reject",
    "sha256": "67e14e7831f684e65c8f99c8d393053d9d3956243d04a2425be404a4979710f7",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test376_err_dup_param_local.rpgle": {
    "codes": [
@@ -4501,7 +4501,7 @@
    "rpgc": "reject",
    "sha256": "7657ac694bb3efdb821fe7def1244c6b6991af984a5b423e51ca97f8b4d6c425",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test377_err_undefined_proc.rpgle": {
    "codes": [
@@ -4527,35 +4527,35 @@
    "rpgc": "reject",
    "sha256": "7bde45b099241073094ae7693c4baa4df420779a11c91a8a62f8bb81955292d3",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test378_local_hides_global.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "9f670fe7d24f31b8ee7d640904ed710d6a8933aa314f9cd3b53f721907db8252",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test379_subst_target.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "11796b2d90f281d3e8f8b5c6ae62615d182855874e83f00c74375dbb1d39f3ae",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test37_inzsr.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "3f1ff9a60d08f1bf66616052f8a02d761f4aad3f28217e7521d66570ed559c49",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test380_fixed_subst_target.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "780d20bfc04b6e6b903caa5f6c0c6d68b5a734aa80bd7689b256d36566be7979",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test381_err_subst_target_num.rpgle": {
    "codes": [
@@ -4574,7 +4574,7 @@
    "rpgc": "reject",
    "sha256": "4d0e40811893b5ad07093c1d227e54586e03beddacac6a3d738921a2f7dc05a2",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test382_err_subst_len_literal.rpgle": {
    "codes": [
@@ -4593,7 +4593,7 @@
    "rpgc": "reject",
    "sha256": "e0915d5a2436344418e693e202fe70c43ef3097469bc0d788e6cbb43f5403250",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test383_err_subst_start_literal.rpgle": {
    "codes": [
@@ -4612,21 +4612,21 @@
    "rpgc": "reject",
    "sha256": "c77ac17d6d40389bcd49e6f2ccc3ec1d2df58166daf99330778106d252e58ed9",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test384_fixed_starts_with_directive.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "f38b8db96d49b5baa515611ef46428986ddbaee4fa852657c5762b57dd94d6aa",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test385_fixed_starts_with_free.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "f5eb8399bc2d6ac8cfeb56838395a318286b8f7758f5772a601afbfe54d7b51a",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test386_if_bif.rpgle": {
    "codes": [
@@ -4672,7 +4672,7 @@
    "rpgc": "accept",
    "sha256": "b3c29def88e0ba4e1d457dff50ec1a01ea1f15ee532b18755e1baa15fffd3711",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test387_err_if_bif_types.rpgle": {
    "codes": [
@@ -4705,7 +4705,7 @@
    "rpgc": "reject",
    "sha256": "82d815e9a1c1ab17f557b05563346b73d51163f0c7429eb68a39bf445a516ea8",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test388_err_if_bif_cond.rpgle": {
    "codes": [
@@ -4738,21 +4738,21 @@
    "rpgc": "reject",
    "sha256": "b86ef7d2d0eba48982ade7b9def17916a01d53b6c1293581cd9e732b0fb84420",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test389_omit_args.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "9ff9a76e7b2993806c69561740dc46b803b8b3e19f7ad47589bfb858e020acea",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test38_ctlopt.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "370d0e2cd118e11b714e87201178720a95e2dd114e782effd00ae8ebee933b7a",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test390_keyword_args.rpgle": {
    "codes": [
@@ -4796,7 +4796,7 @@
    "rpgc": "accept",
    "sha256": "af9ad1df3f42cea17e9240d3831a2886fdafdda030091c71a23eb845e5982bc7",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test391_err_kwarg_unknown.rpgle": {
    "codes": [
@@ -4828,7 +4828,7 @@
    "rpgc": "reject",
    "sha256": "bc4b9b59fe260b5fa8b1117d640619c1315f3af67fb9965f11a054e0ec70e2da",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test392_err_kwarg_twice.rpgle": {
    "codes": [
@@ -4854,7 +4854,7 @@
    "rpgc": "reject",
    "sha256": "ef9c66aee7dab429abe7f1bf668f226aed4d39e16874308b9f22ce7fdfad13ab",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test393_err_kwarg_missing.rpgle": {
    "codes": [
@@ -4880,7 +4880,7 @@
    "rpgc": "reject",
    "sha256": "0b3b8c0d33d5420691707793fdeae2703e6142f5c05f701386427c550946e6aa",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test394_err_kwarg_order.rpgle": {
    "codes": [
@@ -4906,7 +4906,7 @@
    "rpgc": "reject",
    "sha256": "fe772342665b724f3c1ad91e2da9784fce1d17fb2240565a3a83b09d202ebee1",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test395_err_omit_value.rpgle": {
    "codes": [
@@ -4938,14 +4938,14 @@
    "rpgc": "reject",
    "sha256": "e180af42a73d13870e51d2d9a3921bc52ffb97c93cbd1bfddd80d65d2a0fec45",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test396_scanrpl_portion.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "97050ca2318d9fde2500203726a59a471381080d723a18a1ffe6e8a59d728d50",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test397_scanrpl_first_last.rpgle": {
    "codes": [
@@ -4989,28 +4989,28 @@
    "rpgc": "accept",
    "sha256": "cc9e6e363a8a2cf56207fc8f8c05c2ded2c81df3f97471dfe510f7e4026a5693",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test398_scanrpl_empty_scan.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "15adf400970aab81cd023106ad55b582514153b5ad15a199a800cf3f612c7bd0",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test399_options_trim.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "2a020f941a0d349ac449ff3d81edc72f50f6aba3d275d3df6ea4bbc0ec0542d6",
    "verdict": "accept",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test39_figconst.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "596f4c6905a7267bfbf88d229a6bb61c5c89097d91ca4c0416bb2e93cf3a9a52",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test400_options_upper_lower.rpgle": {
    "codes": [
@@ -5055,7 +5055,7 @@
    "rpgc": "accept",
    "sha256": "e90b8b702191e4f9a865c57b0e00cbeada5f61d73433568b12b91cdef466e1ed",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test401_err_options_upper_ref.rpgle": {
    "codes": [
@@ -5080,7 +5080,7 @@
    "rpgc": "reject",
    "sha256": "d705800756b3bb44cd81728a93e401512068781d73f6b1b314306346c7dd9b68",
    "verdict": "reject",
-   "verified": "2026-10-06"
+   "verified": "2026-12-07"
   },
   "test402_dynamic_char.rpgle": {
    "codes": [
@@ -5126,7 +5126,7 @@
    "rpgc": "accept",
    "sha256": "985a027825ca01da937dcb3d0d19dc74b1963854fc2b691f966023138186419c",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test403_err_dynamic_char_subf.rpgle": {
    "codes": [
@@ -5145,7 +5145,7 @@
    "rpgc": "reject",
    "sha256": "cb95860f716d3f387806db30ea169a704c042247e32456a4dec31d16609993f8",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test404_err_dynamic_char_pgm.rpgle": {
    "codes": [
@@ -5170,7 +5170,7 @@
    "rpgc": "reject",
    "sha256": "ec826f1fa34d56bba91cae1465e65975778c5c1782aebb1cbee6325058b9b570",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test405_inz_list.rpgle": {
    "codes": [
@@ -5207,7 +5207,7 @@
    "rpgc": "accept",
    "sha256": "d387b70bc72e582a46c1c1d0d2a2b0f2f4c7c0edcd31243b02b0e0bebdd1ca25",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test406_err_inz_list_long.rpgle": {
    "codes": [
@@ -5226,7 +5226,7 @@
    "rpgc": "reject",
    "sha256": "88cdda6929cc4b855b20e71c42d1201ac91df9692f24efa540c1c93718d35833",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test407_err_inz_list_value.rpgle": {
    "codes": [
@@ -5245,14 +5245,14 @@
    "rpgc": "reject",
    "sha256": "726f4009ad567c8211bb04d4d4b905ade7dfb745f7cbacc799447a44c6a54ddb",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test408_ds_column.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d765a2291d85eaa232e1fd9dde014727691070b0c98b85a46c5f01310711721d",
    "verdict": "accept",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test409_xfoot_ds_column.rpgle": {
    "codes": [
@@ -5292,14 +5292,14 @@
    "rpgc": "accept",
    "sha256": "8f0c65d5b5c191773c5ca2b722b5351149a0d9aa48ccf1cbb2d0947cb81f6dec",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test40_evalr_leavesr.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "a8e22ead3de7e93244c7f96da6d3b4d1c1178254cc6d0a3c724d221fe846224c",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test410_err_ds_column_not_array.rpgle": {
    "codes": [
@@ -5325,7 +5325,7 @@
    "rpgc": "reject",
    "sha256": "441fa5d7b9a3f651d0f5849e224d3350f16ae679e445823404ed5fc07f0b9650",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test411_compcorr.rpgle": {
    "codes": [
@@ -5371,7 +5371,7 @@
    "rpgc": "accept",
    "sha256": "51463f6e972b64ce81080e76474a25eb975c71a8008f370da8c7cd01da060bef",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test412_err_compcorr_types.rpgle": {
    "codes": [
@@ -5404,7 +5404,7 @@
    "rpgc": "reject",
    "sha256": "b120ed0c7f6f94a823aeec41c1c2f6d0b5ff3fafbcec4d840ab4d8980609edb9",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test413_err_compcorr_count.rpgle": {
    "codes": [
@@ -5437,14 +5437,14 @@
    "rpgc": "reject",
    "sha256": "aa109a3cb3da56f67fd5734deba501344cdc8cb696854be6d76eb965385c7a1f",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test414_proc_forward.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d3c00814cbf3508de4249b5469d38eb5b5dee4b54cffc54e4f828879249662bf",
    "verdict": "accept",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test415_deprecated.rpgle": {
    "codes": [
@@ -5495,7 +5495,7 @@
    "rpgc": "accept",
    "sha256": "6938bdef3204e41dae2f721e090bc617e7ccf1e50cbe60b81a54a68c6488c6ae",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test416_lookup_kds.rpgle": {
    "codes": [
@@ -5541,7 +5541,7 @@
    "rpgc": "accept",
    "sha256": "7da2a2e2aae79143d82b417f65e22d6f9ddf3cabddb72d5929e5313b1d277095",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test417_err_lookup_kds_field.rpgle": {
    "codes": [
@@ -5560,7 +5560,7 @@
    "rpgc": "reject",
    "sha256": "7567e9cf8610ec7c19df73931a2d70247ef52b0a8751b464b75d0aa26d02dd6d",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test418_repeat.rpgle": {
    "codes": [
@@ -5607,7 +5607,7 @@
    "rpgc": "accept",
    "sha256": "b92ddea53022eda9319589b4c10b9d0e2c003672c233ad8eef76be07c4bb0781",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test419_err_repeat_fig.rpgle": {
    "codes": [
@@ -5640,14 +5640,14 @@
    "rpgc": "reject",
    "sha256": "1c8c2233abe7fa402d77c8e32b7a1ba4bcae861be7835775705b818a759c1090",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test41_string_bifs.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "6b40af2cd9c5c7fe44595892e1789b320d927dee32773b890c929b8cb474d7de",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test420_param_default.rpgle": {
    "codes": [
@@ -5694,7 +5694,7 @@
    "rpgc": "accept",
    "sha256": "588b8355f209dddc885ad75252e912006d9cb0384d05b26d4097a39919e113a5",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test421_err_param_default_required.rpgle": {
    "codes": [
@@ -5719,7 +5719,7 @@
    "rpgc": "reject",
    "sha256": "6930bef82827a97cfb1f6823f99b0fa2cda5a62ace0d6eb6cd9d96761c1c5121",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test422_progname.rpgle": {
    "codes": [
@@ -5764,14 +5764,14 @@
    "rpgc": "accept",
    "sha256": "a6f2051e823d4f08c9bb0290521af662ac80b254941bb0f55d9f712d3b818e66",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test423_bit_chars.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "0c12c27ffaba62ebb4d473ef77d2f63c822953e84ceebedf79cd06cc74c5dd1e",
    "verdict": "accept",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test424_binary_literal.rpgle": {
    "codes": [
@@ -5817,7 +5817,7 @@
    "rpgc": "accept",
    "sha256": "8ebfce37e3bb7bed26db4c124ddbc3a0fc7bdd341ba01f6b9cc401b5992cc578",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test425_err_binary_literal.rpgle": {
    "codes": [
@@ -5843,14 +5843,14 @@
    "rpgc": "reject",
    "sha256": "95282675c6c4b933fb659bc3b4b167a6100e12a457f7fb12ccb0ae03fcff9426",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test426_auto_next.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "5e5a358b6d4a7a1950f3aac2668807ef938f77c6f937aae87dbfd74eb6b54839",
    "verdict": "accept",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test427_foreach_index.rpgle": {
    "codes": [
@@ -5889,7 +5889,7 @@
    "rpgc": "accept",
    "sha256": "d773b97416ebf1e7aadbb7418d9fb8be56d3c40499befbb3bf68d76e6d1d151f",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test428_err_foreach_index_type.rpgle": {
    "codes": [
@@ -5915,7 +5915,7 @@
    "rpgc": "reject",
    "sha256": "5e6f65b067e894a9e1ccef47d9828aaf2b4c407c5a6dfdcf83aa123c3149294f",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test429_compare_proc.rpgle": {
    "codes": [
@@ -5961,14 +5961,14 @@
    "rpgc": "accept",
    "sha256": "e0a7307e1d67f9f88a45ec2793dc3873085d7ce2c5434bc581340c56c61cd76d",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test42_onexit.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7126373e9444295f059d855968d2797e8cab584ba6501bef4c1260c78eedaf63",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test430_err_compare_proc.rpgle": {
    "codes": [
@@ -6001,14 +6001,14 @@
    "rpgc": "reject",
    "sha256": "0158757f000ad9ced80998066c5cfded1323c484dd04481407b0cdb5cbf37965",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test431_select_when_is.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "fe55b9b1b58530b78415625ef2a35f327095f3417d3d80b04006bf32ce4fc781",
    "verdict": "accept",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test432_when_is_not.rpgle": {
    "codes": [
@@ -6040,7 +6040,7 @@
    "rpgc": "accept",
    "sha256": "94d4270ff86f4eca960ddeb17efcc0b39a7c45871d6990d1598dd19b11eb9e69",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test433_err_select_operand_when.rpgle": {
    "codes": [
@@ -6080,7 +6080,7 @@
    "rpgc": "reject",
    "sha256": "d476c70ebd896e2b44acfa61613cb961f46a56e12b8748e11a91e5d62d1d7590",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test434_empty.rpgle": {
    "codes": [
@@ -6129,7 +6129,7 @@
    "rpgc": "accept",
    "sha256": "26fb60429fde8b3d6da77361463f969c4b22e66d6f8624d51fccf003ab36128e",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test435_hex_bifs.rpgle": {
    "codes": [
@@ -6172,7 +6172,7 @@
    "rpgc": "accept",
    "sha256": "c8b753ae4020360f9fe2d210564d3c0800358424c06991d9c6b7cb9c6f63bd03",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test436_message_directive.rpgle": {
    "codes": [
@@ -6203,7 +6203,7 @@
    "rpgc": "accept",
    "sha256": "12e67ac79b97c01e4f3d05be03ecc12b9704e730c8e595bd46e46b70eee54bd1",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test437_err_message_directive.rpgle": {
    "codes": [
@@ -6222,7 +6222,7 @@
    "rpgc": "reject",
    "sha256": "b7988da0d0e8c7258b0bd911dff41dac1ae6cb5e27fba7dcc1aef249fada3cef",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test438_fixed_message_directive.rpgle": {
    "codes": [
@@ -6241,42 +6241,42 @@
    "rpgc": "accept",
    "sha256": "583259ef02f1df7502b4da91a76110b5e699fd3e18dcdb59f259929813a790b5",
    "verdict": "reject",
-   "verified": "2026-10-07"
+   "verified": "2026-12-07"
   },
   "test439_fixed_cspec_move_dt_unmonitored.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "cf60afb2f8159a984059375cb3ed839ded710c3916c1ca6f521acda600effb02",
    "verdict": "accept",
-   "verified": "2026-10-13"
+   "verified": "2026-12-07"
   },
   "test43_static.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "ac8cfa8cdbebd7c511f4904528f82f7a049597cc975dd99b1abbfb3ca659009e",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test440_fixed_cspec_move_bad_digit.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "a91945a55a7ec9d4a27aa3fc255b77e320f005a2209054c3b3710e75a54ec4ed",
    "verdict": "accept",
-   "verified": "2026-10-21"
+   "verified": "2026-12-07"
   },
   "test441_fixed_ispec_rid_persist.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d0b7ee46e349d7255a747f0deed2e0ce33c128ef81050bab37b4ace4b9bd25f9",
    "verdict": "accept",
-   "verified": "2026-10-21"
+   "verified": "2026-12-07"
   },
   "test442_like_subfield.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "6c0f9b2eefa1d00d1fd1db6604cace432dae4c7b2d265bedd1ae68900811fe7a",
    "verdict": "accept",
-   "verified": "2026-10-21"
+   "verified": "2026-12-07"
   },
   "test443_like_nested_subfield.rpgle": {
    "codes": [
@@ -6321,7 +6321,7 @@
    "rpgc": "accept",
    "sha256": "82c0d46680d76e6aa2c118b6dae84a8f5cecb7be79008e3cb8b1360e6511baf8",
    "verdict": "reject",
-   "verified": "2026-10-21"
+   "verified": "2026-12-07"
   },
   "test444_err_like_no_subfield.rpgle": {
    "codes": [
@@ -6352,14 +6352,14 @@
    "rpgc": "reject",
    "sha256": "ea76ed0d79dc9d0825ea0c20b126723a311baf70907f8debceadd1e1ecadd42b",
    "verdict": "reject",
-   "verified": "2026-10-21"
+   "verified": "2026-12-07"
   },
   "test445_overload_with_prototypes.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "adca1b38e9bc6fdd55eb638f13ec370c4faaefec619a7935784837a5395a8532",
    "verdict": "accept",
-   "verified": "2026-10-21"
+   "verified": "2026-12-07"
   },
   "test446_overload_ind.rpgle": {
    "codes": [
@@ -6384,21 +6384,21 @@
    "rpgc": "accept",
    "sha256": "320e95d468fbe7406b3ed8dd73c12f327a3e6e15d63df47a635465ac1908b280",
    "verdict": "reject",
-   "verified": "2026-10-21"
+   "verified": "2026-12-07"
   },
   "test447_likeds_dim_subfield.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "6290299bd1225e62ebd14122551b822b99acc7705bf00214bc4b9e72b3706486",
    "verdict": "accept",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test448_fixed_dspec_likeds_dim.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "77b298288bdbed8882c7e6fce1cc86a06081ec83afada5dabce046ea6e90f4c2",
    "verdict": "accept",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test449_err_ind_never_set.rpgle": {
    "codes": [
@@ -6424,14 +6424,14 @@
    "rpgc": "reject",
    "sha256": "45cc554b0d66bd64cf025955bdc94dfe68d95ccf877224282c731e27cc382f64",
    "verdict": "reject",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test44_alloc.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b72d62d505c531cd113c0581cc338dcad9c14f6465f90d8f9e8704286ebcd29e",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test450_fixed_err_ind_never_set.rpgle": {
    "codes": [
@@ -6450,7 +6450,7 @@
    "rpgc": "reject",
    "sha256": "0cae7bf9bbcf9d92f186f310ceeb8cc2e96b177d930a03f2db394a949a360683",
    "verdict": "reject",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test451_fixed_err_factor1_not_left.rpgle": {
    "codes": [
@@ -6469,7 +6469,7 @@
    "rpgc": "reject",
    "sha256": "b9be32568d92d792fdce0a40789fc8a62210aec78dcb6ab56c9ad3887bf2baf2",
    "verdict": "reject",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test452_fixed_err_result_not_left.rpgle": {
    "codes": [
@@ -6488,189 +6488,189 @@
    "rpgc": "reject",
    "sha256": "eff44ccdc354365b1b98eb31d659da149c0b52d9b08611cd8cfb29d892dc06ac",
    "verdict": "reject",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test453_cycle_repeat.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "8eba42ae09ea3675340b20431ad5e037584ec625b3bb35da24d14b787e896522",
    "verdict": "accept",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test454_fixed_seton_setoff.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "0bbaa790f84de5506a2ca243b204bf1755fa92b9c449da3b9c10d1bb14d340e8",
    "verdict": "accept",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test455_in_array.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "1e14619861688ba3a9bc0591a52d12cee0c4efced92813f44e818630483e63e1",
    "verdict": "accept",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test456_based_ind_ds.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "c556c0f8081b2ab65d5b50620e4424fa6005e31644af0a51f1e424b3e2ae1382",
    "verdict": "accept",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test457_based_ds_alloc.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "33f373f4caa9466b365c8256ec724ed62436e831c960c1dcd7603781eb46ee74",
    "verdict": "accept",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test458_fixed_based_ind_ds.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "99bacf27e2b2d283c64e6c8411e4f4c3de1dede741c5fef3faaea17ca0da1561",
    "verdict": "accept",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test459_based_dim_likeds.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "e023dca5d0655befe7324c8c5c58840eddf6c5fa5d499ee8b956633b034d55af",
    "verdict": "accept",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test45_array_bifs.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7287e294abddd32ea09ae64299a1e29b454c12bea069ed6d568b9149dc408da2",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test460_based_bare_dim_nested.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "a94e5d41df355e94e787b42408e04d97033ed151b3f05ff20de6a13058380aea",
    "verdict": "accept",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test461_fixed_based_dim_overlay.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "fdc791bc258d3fbb063987cdc7a36bb45e813234803446cb3f32c1f0f1c70cec",
    "verdict": "accept",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test462_unqual_dim_subfield.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "3c8b84a5f4335202362eb84280ee9c50c6e5956c403dddca1472819f147f81da",
    "verdict": "accept",
-   "verified": "2026-10-27"
+   "verified": "2026-12-07"
   },
   "test46_options.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "833c7693b7cb014d179cff8a2035dfd06a8087df1ca73d49a12b0702229dd650",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test47_test.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "c2bf976e4178605c8fa8f4dd18932e19a3ab0d705880b28e91de15e632bfb96b",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test48_nomain.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "06ca83fb0da851a7b1363e04d7fa12ba7ab74e4e3927c9b347811b4bafe3de0c",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test49_extproc.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "33f359a25f50675a989d53d1344af4fb04276ae17e958a7d588f7bc6482d7be0",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test50_numeric_bifs.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "0b84c54c565d05a1cb91097ac7251e1ea1b5cd6547fdb53c17c1119e851ecc68",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test51_string_bifs.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "527b20557d7ed206f77dcc56c120710fa99acb202bb6834dcaa556609f31dc21",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test52_array_bifs.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "d3b858f9c44233a790dd3f417637dce43a5b7ef3fe849c7198d828c9cf35045f",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test53_datetime_bifs.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "908abcfb3eb63b60f9c885d6aa8c71aafbe73f7001b929579f1e98f8bc2095e6",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test54_memory_bifs.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7f855977083ce66d6e0306e3bc1e0804137ec68f9e37cb5bce6eb347a4b85276",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test55_figconst.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "987c9ebf8a331725e0aaa475c7082b0da069b58e2787d30e5eb39403bf36888e",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test56_ctlopt_main.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "1515003fdaa76871103448180ea379d577777efabda1eb3652a117c516c42397",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test57_datfmt.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "7b8fe5d1604643b5c91aabbac83b98fbd66cfe9576e3b53c50d492455b93c746",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test58_foreach_in.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "9b3f34fc3176ef3e5574cc05a1aab3f21df1e6642633a51c9a37e82886e4dae6",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test59_passed_omitted.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "dabbe2e33be75b93e6ff0a41f1f0b6deb03f808029cb0f8cc2b23b9102df43f9",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test60_datatypes.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "179a80c6fa2d4883fbb8899fb42ffcd7220306d332bf3ab0cb4a1f7fc6ac960f",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test61_no_free.rpgle": {
    "codes": [
@@ -6714,14 +6714,14 @@
    "rpgc": "accept",
    "sha256": "bd62e8c7bffabf3c235221618bb6c8c6762e73a342ce726ff9611c1203997567",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test62_overlay_pos.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "65d619400064711da997c50a8cd58bd3bdb8011a49b2ca902813cb08bcfab519",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test63_prefix.rpgle": {
    "codes": [
@@ -6766,161 +6766,161 @@
    "rpgc": "reject",
    "sha256": "211d66c42202181bc91b9a79190ac1da6151c3aea77e3533acce21019718ee59",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test64_omit.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "463698f29ca50dffe983a55fbc04fb0699a3e2c51ce12b3aabd6ccdca1633344",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test65_actgrp.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "3c49958da23f1e1fb8d26f9533089ffdb8dc1ed7a7b4ce80aadb85451591c890",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test66_pssr.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "33a0271f05a3f4d28a4518c0576f6af919a180c615740ef862f4839caa326f67",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test67_pssr_error.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "9d25ff9946e9ad68aa93e1da25174039c215a7acae5bbb94c80b35739a4cca22",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test68_bitwise_power.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "800e9cbb33812c7209b35a1c3b978c627d9ef99d173731df02fe397ef2db1f73",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test68_no_pssr.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "59a45d9682dd6ae4ff61659f5bdb9908b0d844464c69abede4586685fbd6838b",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test69_scanr.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "fc732b8110ff9ed4a9b8b12e0a5c5a87c2b7bcd41e1978bdf3c77e99ef137c90",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test70_editflt_unsh.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "942cd5a0307abbbb6d1a2b6ec32395b1ce4aee85faf31943880a2ac81f84bb0d",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test71_enum_boolean.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "fd77caf85bd8ada5b4bf866c52c03a2a2b96d6cdfed79b1cf0f8d63eab757837",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test72_dim_var.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "5c045a8dd9dc5b005292635bb516c259130aae7c4badc53a43e0d473202fe01b",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test73_date_formats.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "3e4eef7f355abe9ee440fcb5580c4ea4986e1794a4e72e951ea75a52c74800e7",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test74_concat.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "8dfbfe1eb27df5e7a034ea574661a52763da2b1a7be309348326548ce3496406",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test75_tlookup_elem.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "efcc239b0f3169e1740aee6389bddf5fba1c922d7f3660dc65a7b93f6a3d77e2",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test76_ds_dim_var.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "4dbcbd43a6fe8dfc0628070409d7e8d67983f4feb25eb303829175a26ee9f52d",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test77_exec_sql.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "c81b9ca7e6616c80a5e1ae5764802a9347fdfd1606d6e1299e1e9210bc9a767b",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test78_exec_sql_proc.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "37bfd6d29c925a3eb20b52b66151c519a29e64bea7b4e172f45475b7951e94a8",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test79_sql_core.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "3c4770b46045c8346c0412ba7295e7b125a0a0cbbb2a93ee4df8b4361ff0fc92",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test80_sql_cursors.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "2b139744c7ac31c18f899674d1bafdb045460292805a5c24e2e74e1ddfe6f805",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test81_sql_dynamic.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "efeb80f04ab9eb2f7b91e3a19df43424e86231190f3d13ce649f805df4b9893f",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test82_sql_advanced.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "404beb9281ad0b233a56297c39177ceba18cf40651feedf77719e450fddd878f",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test83_sql_multirow.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "27e29239b863d9598a320310630101a4f207a749d36ac20a26921604f4566a73",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test84_sql_connect.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "9c97f7ccec9828f9f3d12508c17a9ac737ae6e1e0f5e176e17ad6d37e3d7d9dc",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test85_getenv.rpgle": {
    "codes": [
@@ -6963,113 +6963,113 @@
    "rpgc": "accept",
    "sha256": "38344cd9f2335b7a6dce4dc174036ae5a2cf862ed01e3346b570359f9743cd48",
    "verdict": "reject",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test86.sqlrpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "a523acad5a4b85c7196b1e1163349a4110e17937fbc869c9c0819eada710021a",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test87.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "8e35419586951c734a3b9eb297153f8c5334f94a7285b42726e95dc8ace5682c",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test88.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "dd78b08d8be44fbc3f199e9ef2106198c70678a1c4a8e5593bb97034ddf42113",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test89.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "a69fc66f056c4433621572b59320010e2f7ea7a9df063becd2a790bf9fd8adfc",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test90_psds_basic.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "2b149898e717b56538dbf131265da611d1cecec97f8063b00e3fbfb2c880a670",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test91_psds_monitor.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "ac432bc2904fffcd8d74f948eb6451d2532291ce36cec2f869031a8aca7b4bfd",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test92_data_area_lda.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "e4baa78e3cf6d78366ae3f3df15222ccb4c3216a4521117cdd0796c11ad5e409",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test93_data_area_named.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b8358649cea9e65a2f015b5a005d3c9b83762d907a0b9571611ad2cd82e67194",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test94_extender_h.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "3f3dc5057adb9b392e06148b6e7d33066e20db0c17bcf585a09ab504b4e0c1c9",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test95_extender_e.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b328a954218b9b389d972896f3bca305225382ab8de7b7b222a2db618c282b2d",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test96_da_status401.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "b2609299bdcbbb712f1e66a2c94aacb6001bfbec7ff6ccb58b220b1302377214",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test97_da_status415.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "603ba96292e2cf8566aa911b3d95998db52486ad438c3b2bacc111ca7dc006b2",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test98_da_status413.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "0a59b12fe90a926d0372d962003fe3b1e4ef43584f10fdc59b643bacce1de471",
    "verdict": "accept",
-   "verified": "2026-09-29"
+   "verified": "2026-12-07"
   },
   "test99_data_into.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "eda4d8b3210d38c0793647b423c39cb19ad23e7443a4fcc92835487a6300f506",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   },
   "test_exfmt.rpgle": {
    "codes": [],
    "rpgc": "accept",
    "sha256": "bf315e65a7cf38809265a94af86a30a1ede38890e32e8a45940891ab3f4f5be0",
    "verdict": "accept",
-   "verified": "2026-09-25"
+   "verified": "2026-12-07"
   }
  },
- "generated": "2026-10-27T19:02:05+00:00"
+ "generated": "2026-12-07T19:53:02+00:00"
 }
